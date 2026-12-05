@@ -198,11 +198,15 @@
       }
     }
 
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+
     /* Subtle reveal animation */
     .reveal {
       opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.65s var(--ease-out-expo), transform 0.65s var(--ease-out-expo);
+      transform: translateY(14px);
+      transition: opacity 0.48s var(--ease-out-expo), transform 0.48s var(--ease-out-expo);
     }
 
     .reveal.in-view {
@@ -294,9 +298,13 @@
     }
 
     .brand-logo-img {
-      height: 32px;
+      height: 34px;
       width: auto;
       object-fit: contain;
+      background: #0a0a0a;
+      padding: 4px 8px;
+      border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
     }
 
     .brand-name {
@@ -519,8 +527,9 @@
       font-family: var(--font-display);
       font-size: clamp(40px, 5.2vw, 68px);
       font-weight: 700;
-      line-height: 1.04;
-      letter-spacing: -0.03em;
+      line-height: 1.05;
+      letter-spacing: -0.015em;
+      word-spacing: 0.12em;
       text-transform: uppercase;
       margin-bottom: 20px;
     }
@@ -710,9 +719,10 @@
       font-family: var(--font-display);
       font-size: clamp(28px, 3.6vw, 42px);
       font-weight: 700;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.01em;
+      word-spacing: 0.12em;
       text-transform: uppercase;
-      line-height: 1.08;
+      line-height: 1.1;
     }
 
     /* Filter Pills */
@@ -822,7 +832,10 @@
     }
 
     .drop-card.sold-out-card .drop-img-main {
-      filter: grayscale(35%) brightness(0.86);
+      object-fit: contain;
+      padding: 0;
+      background: #afafad;
+      filter: saturate(0.85) brightness(0.96);
     }
 
     .drop-card.sold-out-card:hover .drop-img-alt {
@@ -896,7 +909,8 @@
       font-family: var(--font-display);
       font-size: 17px;
       font-weight: 700;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.005em;
+      word-spacing: 0.06em;
       text-transform: uppercase;
       line-height: 1.25;
     }
@@ -905,6 +919,9 @@
       font-size: 13px;
       color: var(--text-muted);
       margin-bottom: 14px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .drop-pricing-row {
@@ -965,7 +982,8 @@
     }
 
     .btn-card-bag {
-      padding: 11px 14px;
+      height: 40px;
+      padding: 0 14px;
       border-radius: 10px;
       background: var(--btn-primary-bg);
       color: var(--btn-primary-text);
@@ -978,7 +996,7 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      transition: opacity 0.2s ease, transform 0.2s ease;
+      transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
     }
 
     .btn-card-bag:hover {
@@ -988,8 +1006,8 @@
 
     .btn-card-bag.sold-out {
       background: var(--pill-bg);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
     }
 
     .btn-card-wa {
@@ -2049,7 +2067,7 @@
             <div class="drop-title-row">
               <h3 class="drop-title">Absolut Vodka Flag</h3>
             </div>
-            <p class="drop-edition-note">Original Vodka Edition &bull; High-Shine Finish</p>
+            <p class="drop-edition-note">Original Edition &bull; 45 &times; 35"</p>
 
             <div class="drop-pricing-row">
               <span class="price-current">₹2,099</span>
@@ -2687,9 +2705,9 @@
     }, { passive: true });
 
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry, idx) => {
+      entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          setTimeout(() => entry.target.classList.add('in-view'), idx * 45);
+          entry.target.classList.add('in-view');
           observer.unobserve(entry.target);
         }
       });
