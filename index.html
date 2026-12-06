@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>WALLWAVE — Drop 01 // Premium Glossy Wall Flags</title>
-  <meta name="description" content="WALLWAVE Drop 01. Premium 45x35 inch glossy wall flags with reinforced zero-damage corner loops. Honestly Nevermind, Take Care, and Absolut Vodka.">
+  <title>WALLWAVE — Drop 01 // Glossy Streetwear Wall Flags &amp; Tapestries</title>
+  <meta name="description" content="WALLWAVE Drop 01. High-shine 45x35 inch glossy wall tapestries and flags with reinforced zero-damage corner loops. Honestly Nevermind, Take Care, Absolut Vodka.">
   <link rel="icon" type="image/png" href="images/logo.png">
 
   <!-- OpenGraph -->
-  <meta property="og:title" content="WALLWAVE — Drop 01 // Wall Flags">
-  <meta property="og:description" content="Premium glossy wall flags. High-shine fabric, reinforced corner loops. Honestly Nevermind, Take Care, Absolut Vodka.">
+  <meta property="og:title" content="WALLWAVE — Drop 01 // Glossy Wall Flags">
+  <meta property="og:description" content="Wall art built different. High-shine 45x35 inch flags with reinforced corner loops. Ships in rigid tubes across India.">
   <meta property="og:image" content="images/godsplan-room.png">
   <meta property="og:type" content="website">
 
   <style>
     /* ==========================================================================
-       1. TYPOGRAPHY: GENUINE NEUE HAAS GROTESK (LOCALLY HOSTED)
+       1. TYPOGRAPHY: GENUINE NEUE HAAS GROTESK (LOCALLY SERVED)
        ========================================================================== */
     @font-face {
       font-family: 'Neue Haas Grotesk Display';
@@ -68,7 +68,7 @@
     }
 
     /* ==========================================================================
-       2. EDITORIAL DESIGN SYSTEM & DUAL THEME TOKENS
+       2. DESIGN TOKENS & DUAL THEME ARCHITECTURE
        ========================================================================== */
     :root {
       --font-display: 'Neue Haas Grotesk Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -77,72 +77,76 @@
       --accent: #ff4d00;
       --accent-soft: rgba(255, 77, 0, 0.12);
       --wa-green: #25d366;
-      --wa-hover: #1fba57;
+      --wa-hover: #1fb857;
       --sold-out: #ff3b4e;
       --sold-out-soft: rgba(255, 59, 78, 0.12);
-      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --gold: #f5b400;
+      --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
       /* Dark Mode (Obsidian Editorial) */
-      --bg: #070707;
-      --bg-elevated: #0f0f0f;
-      --bg-card: #121212;
-      --bg-card-hover: #181818;
-      --text: #f7f7f7;
-      --text-muted: #999999;
-      --text-dim: #5e5e5e;
-      --border: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.18);
-      --header-bg: rgba(7, 7, 7, 0.82);
+      --bg: #070708;
+      --bg-alt: #0d0d0f;
+      --bg-card: #121215;
+      --bg-card-hover: #18181c;
+      --text: #f5f5f7;
+      --text-muted: #9a9aa2;
+      --text-dim: #62626a;
+      --border: rgba(255, 255, 255, 0.085);
+      --border-strong: rgba(255, 255, 255, 0.2);
+      --header-bg: rgba(7, 7, 8, 0.84);
       --ticker-bg: #000000;
       --pill-bg: rgba(255, 255, 255, 0.06);
       --btn-primary-bg: #ffffff;
-      --btn-primary-text: #070707;
-      --card-shadow: 0 20px 48px rgba(0, 0, 0, 0.65);
+      --btn-primary-text: #070708;
+      --card-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
       --overlay: rgba(0, 0, 0, 0.78);
+      --input-bg: #16161a;
     }
 
     [data-theme="light"] {
-      --bg: #f7f7f5;
-      --bg-elevated: #ffffff;
+      --bg: #f8f8f6;
+      --bg-alt: #ffffff;
       --bg-card: #ffffff;
-      --bg-card-hover: #f2f2ef;
-      --text: #0a0a0a;
-      --text-muted: #585858;
-      --text-dim: #8c8c8c;
-      --border: rgba(0, 0, 0, 0.08);
-      --border-strong: rgba(0, 0, 0, 0.18);
-      --header-bg: rgba(247, 247, 245, 0.85);
-      --ticker-bg: #0a0a0a;
+      --bg-card-hover: #f3f3f0;
+      --text: #0a0a0c;
+      --text-muted: #55555d;
+      --text-dim: #8a8a93;
+      --border: rgba(0, 0, 0, 0.085);
+      --border-strong: rgba(0, 0, 0, 0.2);
+      --header-bg: rgba(248, 248, 246, 0.88);
+      --ticker-bg: #0a0a0c;
       --pill-bg: rgba(0, 0, 0, 0.05);
-      --btn-primary-bg: #0a0a0a;
+      --btn-primary-bg: #0a0a0c;
       --btn-primary-text: #ffffff;
-      --card-shadow: 0 18px 40px rgba(0, 0, 0, 0.07);
-      --overlay: rgba(0, 0, 0, 0.55);
+      --card-shadow: 0 18px 42px rgba(0, 0, 0, 0.07);
+      --overlay: rgba(0, 0, 0, 0.56);
+      --input-bg: #f1f1ef;
     }
 
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
-        --bg: #f7f7f5;
-        --bg-elevated: #ffffff;
+        --bg: #f8f8f6;
+        --bg-alt: #ffffff;
         --bg-card: #ffffff;
-        --bg-card-hover: #f2f2ef;
-        --text: #0a0a0a;
-        --text-muted: #585858;
-        --text-dim: #8c8c8c;
-        --border: rgba(0, 0, 0, 0.08);
-        --border-strong: rgba(0, 0, 0, 0.18);
-        --header-bg: rgba(247, 247, 245, 0.85);
-        --ticker-bg: #0a0a0a;
+        --bg-card-hover: #f3f3f0;
+        --text: #0a0a0c;
+        --text-muted: #55555d;
+        --text-dim: #8a8a93;
+        --border: rgba(0, 0, 0, 0.085);
+        --border-strong: rgba(0, 0, 0, 0.2);
+        --header-bg: rgba(248, 248, 246, 0.88);
+        --ticker-bg: #0a0a0c;
         --pill-bg: rgba(0, 0, 0, 0.05);
-        --btn-primary-bg: #0a0a0a;
+        --btn-primary-bg: #0a0a0c;
         --btn-primary-text: #ffffff;
-        --card-shadow: 0 18px 40px rgba(0, 0, 0, 0.07);
-        --overlay: rgba(0, 0, 0, 0.55);
+        --card-shadow: 0 18px 42px rgba(0, 0, 0, 0.07);
+        --overlay: rgba(0, 0, 0, 0.56);
+        --input-bg: #f1f1ef;
       }
     }
 
     /* ==========================================================================
-       3. RESET & BASE
+       3. BASE RESET & UTILITIES
        ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -166,47 +170,29 @@
       overflow-x: hidden;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button {
-      font-family: inherit;
-      cursor: pointer;
-      border: none;
-      background: none;
-      color: inherit;
-    }
-
-    img {
-      max-width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 0 28px;
-    }
-
-    @media (max-width: 768px) {
-      .container {
-        padding: 0 18px;
-      }
-    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
 
     section[id] {
       scroll-margin-top: 84px;
     }
 
-    /* Subtle reveal animation */
+    .container {
+      width: 100%;
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    @media (max-width: 768px) {
+      .container { padding: 0 16px; }
+    }
+
     .reveal {
       opacity: 0;
-      transform: translateY(14px);
-      transition: opacity 0.48s var(--ease-out-expo), transform 0.48s var(--ease-out-expo);
+      transform: translateY(16px);
+      transition: opacity 0.52s var(--ease-expo), transform 0.52s var(--ease-expo);
     }
 
     .reveal.in-view {
@@ -215,7 +201,7 @@
     }
 
     /* ==========================================================================
-       4. CONTINUOUS RIGHT-TO-LEFT WARNING MARQUEE
+       4. CONTINUOUS RIGHT-TO-LEFT ANNOUNCEMENT TICKER
        ========================================================================== */
     .announcement-bar {
       background: var(--ticker-bg);
@@ -229,12 +215,14 @@
       overflow: hidden;
       white-space: nowrap;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: relative;
+      z-index: 1001;
     }
 
     .ticker-loop {
       display: inline-flex;
       white-space: nowrap;
-      animation: tickerRTL 32s linear infinite;
+      animation: tickerRTL 34s linear infinite;
     }
 
     .announcement-bar:hover .ticker-loop {
@@ -245,7 +233,7 @@
       display: inline-flex;
       align-items: center;
       gap: 14px;
-      padding: 0 26px;
+      padding: 0 28px;
     }
 
     .ticker-dot {
@@ -253,6 +241,7 @@
       height: 5px;
       border-radius: 50%;
       background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
     }
 
     @keyframes tickerRTL {
@@ -261,7 +250,7 @@
     }
 
     /* ==========================================================================
-       5. GLASSMORPHIC STICKY HEADER + SCROLL PROGRESS
+       5. 3-COLUMN SHOPIFY PLUS STICKY HEADER
        ========================================================================== */
     .site-header {
       position: sticky;
@@ -285,40 +274,23 @@
     }
 
     .header-inner {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      height: 74px;
+      gap: 16px;
+    }
+
+    .nav-left {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      height: 70px;
-    }
-
-    .brand-wrap {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-    }
-
-    .brand-logo-img {
-      height: 34px;
-      width: auto;
-      object-fit: contain;
-      background: #0a0a0a;
-      padding: 4px 8px;
-      border-radius: 7px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .brand-name {
-      font-family: var(--font-display);
-      font-size: 19px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
+      gap: 28px;
     }
 
     .nav-menu {
       display: flex;
       align-items: center;
-      gap: 34px;
+      gap: 26px;
       list-style: none;
     }
 
@@ -326,17 +298,16 @@
       font-family: var(--font-display);
       font-size: 12px;
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--text-muted);
-      transition: color 0.2s ease;
       position: relative;
       padding: 6px 0;
+      transition: color 0.2s ease;
+      white-space: nowrap;
     }
 
-    .nav-menu a:hover {
-      color: var(--text);
-    }
+    .nav-menu a:hover { color: var(--text); }
 
     .nav-menu a::after {
       content: '';
@@ -346,16 +317,45 @@
       width: 0%;
       height: 1.5px;
       background: var(--text);
-      transition: width 0.25s var(--ease-out-expo);
+      transition: width 0.25s var(--ease-expo);
     }
 
-    .nav-menu a:hover::after {
-      width: 100%;
+    .nav-menu a:hover::after { width: 100%; }
+
+    /* Centered Chrome Brand Medallion */
+    .brand-center {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .header-ctrls {
+    .brand-logo-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #050506;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+      transition: transform 0.25s var(--ease-expo), border-color 0.2s ease;
+    }
+
+    .brand-logo-pill:hover {
+      transform: scale(1.03);
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+
+    .brand-logo-img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .header-right {
       display: flex;
       align-items: center;
+      justify-content: flex-end;
       gap: 10px;
     }
 
@@ -383,78 +383,65 @@
       height: 17px;
     }
 
-    .bag-count {
-      position: absolute;
-      top: -4px;
-      right: -4px;
+    .bag-pill-btn {
+      height: 38px;
+      padding: 0 15px;
+      border-radius: 999px;
+      background: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .bag-pill-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    .bag-badge-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       min-width: 18px;
       height: 18px;
       padding: 0 5px;
       border-radius: 999px;
       background: var(--accent);
       color: #ffffff;
-      font-family: var(--font-display);
       font-size: 10px;
       font-weight: 700;
-      display: none;
-      align-items: center;
-      justify-content: center;
     }
 
-    .bag-count.has-items {
-      display: flex;
+    .mobile-menu-btn { display: none; }
+
+    @media (max-width: 1040px) {
+      .nav-menu { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
     }
 
-    .header-wa-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      background: var(--wa-green);
-      color: #ffffff;
-      font-family: var(--font-display);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      transition: transform 0.2s ease, background 0.2s ease;
+    @media (max-width: 560px) {
+      .brand-logo-img { height: 28px; }
+      .brand-logo-pill { padding: 3px 9px; }
+      .bag-label-txt { display: none; }
+      .bag-pill-btn { padding: 0 11px; }
     }
 
-    .header-wa-pill:hover {
-      background: var(--wa-hover);
-      transform: translateY(-1px);
-    }
-
-    .mobile-menu-btn {
-      display: none;
-    }
-
-    @media (max-width: 880px) {
-      .nav-menu {
-        display: none;
-      }
-      .mobile-menu-btn {
-        display: inline-flex;
-      }
-      .header-wa-pill span {
-        display: none;
-      }
-      .header-wa-pill {
-        padding: 9px;
-      }
-    }
-
-    /* Mobile Drawer Nav */
+    /* Mobile Nav Drawer */
     .mobile-nav-drawer {
       display: none;
-      padding: 16px 20px 22px;
+      padding: 16px 20px 24px;
       border-top: 1px solid var(--border);
-      background: var(--bg-elevated);
+      background: var(--bg-alt);
     }
-    .mobile-nav-drawer.open {
-      display: block;
-    }
+    .mobile-nav-drawer.open { display: block; }
     .mobile-nav-list {
       list-style: none;
       display: flex;
@@ -472,30 +459,45 @@
     }
 
     /* ==========================================================================
-       6. EDITORIAL SPLIT HERO SECTION
+       6. FLAGSHIP EDITORIAL SPLIT HERO (INTERACTIVE STAGE)
        ========================================================================== */
     .hero {
-      padding: 56px 0 64px;
+      padding: 36px 0 42px;
       border-bottom: 1px solid var(--border);
       position: relative;
       overflow: hidden;
     }
 
+    .hero-glow {
+      position: absolute;
+      top: -160px;
+      right: -120px;
+      width: 640px;
+      height: 640px;
+      background: radial-gradient(circle, rgba(255, 77, 0, 0.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 48px;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 52px;
       align-items: center;
+      position: relative;
+      z-index: 1;
     }
 
     @media (max-width: 960px) {
-      .hero {
-        padding: 40px 0 48px;
-      }
-      .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
-      }
+      .hero { padding: 34px 0 44px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    .hero-top-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
     }
 
     .hero-eyebrow {
@@ -509,10 +511,9 @@
       font-family: var(--font-display);
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 20px;
+      color: var(--text);
     }
 
     .hero-eyebrow .live-dot {
@@ -523,15 +524,33 @@
       box-shadow: 0 0 8px var(--accent);
     }
 
+    .hero-rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .hero-rating-stars {
+      color: var(--gold);
+      letter-spacing: 1px;
+    }
+
     .hero-title {
       font-family: var(--font-display);
-      font-size: clamp(40px, 5.2vw, 68px);
+      font-size: clamp(40px, 5.1vw, 68px);
       font-weight: 700;
-      line-height: 1.05;
+      line-height: 1.04;
       letter-spacing: -0.015em;
-      word-spacing: 0.12em;
+      word-spacing: 0.1em;
       text-transform: uppercase;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .hero-title span {
@@ -542,37 +561,38 @@
       font-size: 16px;
       line-height: 1.65;
       color: var(--text-muted);
-      max-width: 520px;
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+
+    .hero-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      padding: 18px 0;
       margin-bottom: 28px;
-    }
-
-    .hero-meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      margin-bottom: 32px;
-      padding-top: 18px;
       border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
-    .hero-meta-item {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
+    @media (max-width: 560px) {
+      .hero-meta-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     .hero-meta-label {
+      display: block;
       font-family: var(--font-display);
       font-size: 10px;
       font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--text-dim);
+      margin-bottom: 2px;
     }
 
     .hero-meta-val {
       font-family: var(--font-display);
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
       color: var(--text);
     }
@@ -596,7 +616,7 @@
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      transition: transform 0.25s var(--ease-out-expo), opacity 0.2s ease;
+      transition: transform 0.25s var(--ease-expo), opacity 0.2s ease;
     }
 
     .btn-primary:hover {
@@ -608,7 +628,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 15px 26px;
+      padding: 15px 24px;
       border-radius: 999px;
       background: transparent;
       border: 1px solid var(--border-strong);
@@ -626,47 +646,77 @@
       border-color: var(--text);
     }
 
-    /* Hero Editorial Frame */
-    .hero-visual-card {
+    /* Hero Interactive Showcase Stage */
+    .hero-stage {
       position: relative;
-      border-radius: 18px;
+      border-radius: 20px;
       overflow: hidden;
       aspect-ratio: 4 / 5;
-      max-height: 540px;
+      max-height: 495px;
       width: 100%;
       border: 1px solid var(--border);
-      background: #0d0d0d;
-      cursor: pointer;
+      background: #0d0d0f;
       box-shadow: var(--card-shadow);
     }
 
-    .hero-visual-card img {
+    .hero-stage-img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.8s var(--ease-out-expo);
+      transition: opacity 0.45s ease, transform 0.8s var(--ease-expo);
+      cursor: pointer;
     }
 
-    .hero-visual-card:hover img {
-      transform: scale(1.04);
+    .hero-stage:hover .hero-stage-img {
+      transform: scale(1.03);
     }
 
-    .hero-visual-caption {
+    .hero-stage-dots {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      display: flex;
+      gap: 6px;
+      z-index: 3;
+    }
+
+    .hero-stage-dot {
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(10, 10, 12, 0.68);
+      backdrop-filter: blur(8px);
+      color: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      transition: all 0.2s ease;
+    }
+
+    .hero-stage-dot.active {
+      background: #ffffff;
+      color: #070708;
+      border-color: #ffffff;
+    }
+
+    .hero-stage-card {
       position: absolute;
       bottom: 16px;
       left: 16px;
       right: 16px;
-      padding: 14px 18px;
-      border-radius: 12px;
-      background: rgba(10, 10, 10, 0.72);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(10, 10, 12, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       color: #ffffff;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
+      z-index: 3;
     }
 
     .hero-caption-title {
@@ -682,18 +732,99 @@
       color: rgba(255, 255, 255, 0.72);
     }
 
-    .hero-caption-price {
+    .hero-stage-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .hero-stage-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #070708;
       font-family: var(--font-display);
-      font-size: 16px;
+      font-size: 11px;
       font-weight: 700;
-      white-space: nowrap;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .hero-stage-btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
     }
 
     /* ==========================================================================
-       7. DROPS CATALOG WITH FILTERING
+       7. SHOPIFY TRUST & VALUE PILLAR BAR
+       ========================================================================== */
+    .trust-strip {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-alt);
+    }
+
+    .trust-strip-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    @media (max-width: 900px) {
+      .trust-strip-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 520px) {
+      .trust-strip-grid { grid-template-columns: 1fr; }
+    }
+
+    .trust-strip-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 18px;
+      border-right: 1px solid var(--border);
+    }
+
+    .trust-strip-item:last-child { border-right: none; }
+
+    @media (max-width: 900px) {
+      .trust-strip-item { border-bottom: 1px solid var(--border); }
+      .trust-strip-item:nth-child(2n) { border-right: none; }
+    }
+
+    .trust-icon-box {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--pill-bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .trust-icon-box svg { width: 18px; height: 18px; }
+
+    .trust-title {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .trust-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       8. DROP 01 CATALOG WITH FILTER + SORT + WISHLIST
        ========================================================================== */
     .drops-section {
-      padding: 76px 0 92px;
+      padding: 72px 0 84px;
     }
 
     .section-head {
@@ -702,7 +833,7 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 20px;
-      margin-bottom: 36px;
+      margin-bottom: 34px;
     }
 
     .section-eyebrow {
@@ -725,7 +856,13 @@
       line-height: 1.1;
     }
 
-    /* Filter Pills */
+    .catalog-toolbar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -733,16 +870,20 @@
     }
 
     .filter-pill {
-      padding: 8px 16px;
+      height: 36px;
+      padding: 0 16px;
       border-radius: 999px;
       background: var(--pill-bg);
       border: 1px solid var(--border);
       font-family: var(--font-display);
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      line-height: 1;
       transition: all 0.2s ease;
     }
 
@@ -757,6 +898,28 @@
       border-color: var(--text);
     }
 
+    .sort-select {
+      height: 36px;
+      padding: 0 32px 0 15px;
+      border-radius: 999px;
+      background-color: var(--pill-bg);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238a8a93' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 34px;
+      appearance: none;
+      -webkit-appearance: none;
+      outline: none;
+      cursor: pointer;
+    }
+
     /* Grid */
     .drops-grid {
       display: grid;
@@ -764,17 +927,12 @@
       gap: 24px;
     }
 
-    @media (max-width: 1150px) {
-      .drops-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+    @media (max-width: 1160px) {
+      .drops-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (max-width: 600px) {
-      .drops-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-      }
+      .drops-grid { grid-template-columns: 1fr; gap: 26px; }
     }
 
     /* Product Card */
@@ -785,7 +943,7 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.35s var(--ease-out-expo), border-color 0.3s ease, box-shadow 0.35s ease;
+      transition: transform 0.35s var(--ease-expo), border-color 0.3s ease, box-shadow 0.35s ease;
       position: relative;
     }
 
@@ -795,16 +953,14 @@
       box-shadow: var(--card-shadow);
     }
 
-    .drop-card.is-hidden {
-      display: none;
-    }
+    .drop-card.is-hidden { display: none; }
 
     .drop-media-box {
       position: relative;
       width: 100%;
       aspect-ratio: 4 / 5;
       overflow: hidden;
-      background: #0d0d0d;
+      background: #0d0d0f;
       cursor: pointer;
     }
 
@@ -815,31 +971,28 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: opacity 0.45s ease, transform 0.65s var(--ease-out-expo), filter 0.35s ease;
+      transition: opacity 0.42s ease, transform 0.65s var(--ease-expo), filter 0.35s ease;
     }
 
-    .drop-img-alt {
-      opacity: 0;
-    }
+    .drop-img-alt { opacity: 0; }
 
     .drop-card:hover .drop-img-alt {
       opacity: 1;
       transform: scale(1.04);
     }
 
-    .drop-card:hover .drop-img-main {
-      opacity: 0;
+    .drop-card:hover .drop-img-main { opacity: 0; }
+
+    /* Seamless studio backdrop for Karan Aujla flat-lay (no cropping) */
+    .drop-card.sold-out-card .drop-media-box {
+      background: #afafad;
     }
 
     .drop-card.sold-out-card .drop-img-main {
       object-fit: contain;
       padding: 0;
       background: #afafad;
-      filter: saturate(0.85) brightness(0.96);
-    }
-
-    .drop-card.sold-out-card:hover .drop-img-alt {
-      filter: grayscale(0%) brightness(1);
+      filter: saturate(0.86) brightness(0.96);
     }
 
     .drop-badge-tag {
@@ -853,7 +1006,7 @@
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      background: rgba(10, 10, 10, 0.76);
+      background: rgba(10, 10, 12, 0.78);
       backdrop-filter: blur(10px);
       color: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.14);
@@ -865,27 +1018,58 @@
       border-color: transparent;
     }
 
-    .drop-quick-hint {
+    .wishlist-btn {
       position: absolute;
-      bottom: 12px;
+      top: 12px;
       right: 12px;
-      padding: 6px 11px;
-      border-radius: 999px;
-      background: rgba(10, 10, 10, 0.72);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(10, 10, 12, 0.65);
       backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 3;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    .wishlist-btn:hover { transform: scale(1.1); }
+    .wishlist-btn.saved {
+      background: #ffffff;
+      color: var(--sold-out);
+    }
+
+    .wishlist-btn svg { width: 15px; height: 15px; }
+
+    /* Hover Quick View pill */
+    .drop-hover-bar {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: rgba(10, 10, 12, 0.76);
+      backdrop-filter: blur(10px);
       color: #ffffff;
       font-family: var(--font-display);
       font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
+      font-weight: 700;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       opacity: 0;
-      transform: translateY(4px);
-      transition: opacity 0.25s ease, transform 0.25s ease;
+      transform: translateY(6px);
+      transition: opacity 0.25s ease, transform 0.25s var(--ease-expo);
       z-index: 2;
     }
 
-    .drop-card:hover .drop-quick-hint {
+    .drop-card:hover .drop-hover-bar {
       opacity: 1;
       transform: translateY(0);
     }
@@ -897,13 +1081,24 @@
       flex-grow: 1;
     }
 
-    .drop-title-row {
+    .drop-meta-top {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
+      font-size: 11px;
+      color: var(--text-dim);
+      font-weight: 600;
     }
+
+    .drop-mini-rating {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--text-muted);
+    }
+
+    .drop-mini-rating .star { color: var(--gold); }
 
     .drop-title {
       font-family: var(--font-display);
@@ -913,6 +1108,7 @@
       word-spacing: 0.06em;
       text-transform: uppercase;
       line-height: 1.25;
+      margin-bottom: 4px;
     }
 
     .drop-edition-note {
@@ -929,7 +1125,7 @@
       align-items: baseline;
       gap: 8px;
       margin-top: auto;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .price-current {
@@ -964,9 +1160,7 @@
       margin-bottom: 16px;
     }
 
-    .drop-stock-row.sold-out {
-      color: var(--sold-out);
-    }
+    .drop-stock-row.sold-out { color: var(--sold-out); }
 
     .stock-dot {
       width: 6px;
@@ -996,7 +1190,7 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+      transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
     .btn-card-bag:hover {
@@ -1027,105 +1221,250 @@
       transform: translateY(-1px);
     }
 
-    .btn-card-wa svg {
-      width: 17px;
-      height: 17px;
-      fill: currentColor;
-    }
+    .btn-card-wa svg { width: 17px; height: 17px; fill: currentColor; }
 
     /* ==========================================================================
-       8. CRAFTSMANSHIP & DETAILS
+       9. CATEGORY ROADMAP ("TAPESTRY IS A CATEGORY, MORE COMING SOON")
        ========================================================================== */
-    .craft-section {
-      padding: 84px 0;
+    .categories-section {
+      padding: 76px 0;
       border-top: 1px solid var(--border);
-      background: var(--bg-elevated);
+      background: var(--bg-alt);
     }
 
-    .craft-grid {
+    .categories-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin-top: 38px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 34px;
     }
 
-    @media (max-width: 860px) {
-      .craft-grid {
-        grid-template-columns: 1fr;
-      }
+    @media (max-width: 1024px) {
+      .categories-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
-    .craft-card {
-      padding: 30px;
+    @media (max-width: 560px) {
+      .categories-grid { grid-template-columns: 1fr; }
+    }
+
+    .cat-card {
+      padding: 26px 24px;
       border-radius: 16px;
       background: var(--bg-card);
       border: 1px solid var(--border);
-      transition: border-color 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 186px;
+      transition: border-color 0.25s ease, transform 0.25s var(--ease-expo);
+      cursor: pointer;
     }
 
-    .craft-card:hover {
+    .cat-card:hover {
       border-color: var(--border-strong);
+      transform: translateY(-3px);
     }
 
-    .craft-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      color: var(--accent);
+    .cat-card.live {
+      border-color: var(--accent);
+      background: linear-gradient(145deg, var(--bg-card) 60%, var(--accent-soft));
+    }
+
+    .cat-top {
       display: flex;
       align-items: center;
-      justify-content: center;
+      justify-content: space-between;
       margin-bottom: 18px;
     }
 
-    .craft-icon svg {
-      width: 20px;
-      height: 20px;
-    }
-
-    .craft-num {
+    .cat-num {
       font-family: var(--font-display);
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.14em;
       color: var(--text-dim);
-      margin-bottom: 6px;
     }
 
-    .craft-title {
+    .cat-status {
+      padding: 3px 9px;
+      border-radius: 999px;
       font-family: var(--font-display);
-      font-size: 18px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--pill-bg);
+      color: var(--text-muted);
+    }
+
+    .cat-card.live .cat-status {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .cat-name {
+      font-family: var(--font-display);
+      font-size: 19px;
       font-weight: 700;
       text-transform: uppercase;
-      margin-bottom: 10px;
+      margin-bottom: 6px;
+      line-height: 1.25;
     }
 
-    .craft-text {
-      font-size: 14px;
+    .cat-desc {
+      font-size: 13px;
       color: var(--text-muted);
-      line-height: 1.65;
+      margin-bottom: 16px;
+      min-height: 42px;
+    }
+
+    .cat-link {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
 
     /* ==========================================================================
-       9. LOOKBOOK (ROOM ATMOSPHERE)
+       10. INTERACTIVE SIZE & CRAFTSMANSHIP PROOF
        ========================================================================== */
-    .lookbook-section {
+    .craft-section {
       padding: 84px 0;
       border-top: 1px solid var(--border);
     }
 
-    .lookbook-grid {
+    .craft-showcase {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 44px;
+      align-items: center;
       margin-top: 38px;
     }
 
-    @media (max-width: 860px) {
-      .lookbook-grid {
-        grid-template-columns: 1fr;
-      }
+    @media (max-width: 920px) {
+      .craft-showcase { grid-template-columns: 1fr; gap: 28px; }
+    }
+
+    .craft-media-frame {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      aspect-ratio: 1 / 1;
+      max-height: 490px;
+      width: 100%;
+      position: relative;
+      box-shadow: var(--card-shadow);
+    }
+
+    .craft-media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.2s ease;
+    }
+
+    .craft-media-frame.is-diagram img {
+      object-fit: contain;
+      padding: 18px;
+      background: #ffffff;
+    }
+
+    .craft-media-label {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: rgba(10, 10, 12, 0.78);
+      backdrop-filter: blur(10px);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .craft-tabs-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .craft-tab-card {
+      text-align: left;
+      padding: 22px 24px;
+      border-radius: 14px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .craft-tab-card:hover { border-color: var(--border-strong); }
+
+    .craft-tab-card.active {
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+    }
+
+    .craft-tab-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .craft-tab-title {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .craft-tab-tag {
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .craft-tab-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ==========================================================================
+       11. ROOM LOOKBOOK (4-TILE REAL SPACE GALLERY)
+       ========================================================================== */
+    .lookbook-section {
+      padding: 84px 0;
+      border-top: 1px solid var(--border);
+      background: var(--bg-alt);
+    }
+
+    .lookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 36px;
+    }
+
+    @media (max-width: 1024px) {
+      .lookbook-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 560px) {
+      .lookbook-grid { grid-template-columns: 1fr; }
     }
 
     .lookbook-card {
@@ -1141,20 +1480,18 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.65s var(--ease-out-expo);
+      transition: transform 0.65s var(--ease-expo);
     }
 
-    .lookbook-card:hover img {
-      transform: scale(1.05);
-    }
+    .lookbook-card:hover img { transform: scale(1.05); }
 
     .lookbook-overlay {
       position: absolute;
       bottom: 0;
       left: 0;
       right: 0;
-      padding: 24px;
-      background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, transparent 100%);
+      padding: 22px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 100%);
       color: #ffffff;
     }
 
@@ -1169,36 +1506,99 @@
 
     .lookbook-title {
       font-family: var(--font-display);
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 700;
       text-transform: uppercase;
       margin-top: 4px;
     }
 
     /* ==========================================================================
-       10. SUPPORT & RETURN POLICY
+       12. VERIFIED COLLECTOR REVIEWS & CUSTOMER CARE
        ========================================================================== */
-    .support-section {
+    .reviews-section {
       padding: 84px 0;
       border-top: 1px solid var(--border);
-      background: var(--bg-elevated);
+    }
+
+    .reviews-summary-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 34px;
+    }
+
+    @media (max-width: 900px) {
+      .reviews-grid { grid-template-columns: 1fr; }
+    }
+
+    .review-card {
+      padding: 26px;
+      border-radius: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-stars {
+      color: var(--gold);
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .review-quote {
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--text);
+      margin-bottom: 18px;
+    }
+
+    .review-author-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+    }
+
+    .review-name { font-weight: 700; }
+    .review-verified { color: var(--wa-green); font-weight: 600; }
+
+    /* Support Grid */
+    .support-section {
+      padding: 76px 0;
+      border-top: 1px solid var(--border);
+      background: var(--bg-alt);
     }
 
     .support-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin-top: 38px;
+      gap: 22px;
+      margin-top: 34px;
     }
 
     @media (max-width: 860px) {
-      .support-grid {
-        grid-template-columns: 1fr;
-      }
+      .support-grid { grid-template-columns: 1fr; }
     }
 
     .support-card {
-      padding: 30px;
+      padding: 28px;
       border-radius: 16px;
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -1213,20 +1613,17 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
-    .support-icon svg {
-      width: 20px;
-      height: 20px;
-    }
+    .support-icon svg { width: 19px; height: 19px; }
 
     .support-title {
       font-family: var(--font-display);
-      font-size: 17px;
+      font-size: 16px;
       font-weight: 700;
       text-transform: uppercase;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .support-text {
@@ -1243,50 +1640,98 @@
     }
 
     /* ==========================================================================
-       11. MINIMAL FOOTER
+       13. FLAGSHIP SHOPIFY FOOTER WITH VIP DROP SIGNUP
        ========================================================================== */
     .site-footer {
-      padding: 56px 0 32px;
+      padding: 68px 0 34px;
       border-top: 1px solid var(--border);
       background: var(--bg);
     }
 
-    .footer-flex {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 24px;
-      padding-bottom: 28px;
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr 0.8fr 1.2fr;
+      gap: 40px;
+      padding-bottom: 44px;
       border-bottom: 1px solid var(--border);
     }
 
-    .footer-brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
+    @media (max-width: 960px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
     }
 
-    .footer-links {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 24px;
-      list-style: none;
+    @media (max-width: 560px) {
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
     }
 
-    .footer-links a {
+    .footer-manifesto {
+      font-size: 14px;
+      color: var(--text-muted);
+      max-width: 300px;
+      margin: 14px 0 20px;
+      line-height: 1.6;
+    }
+
+    .footer-col-title {
       font-family: var(--font-display);
       font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.1em;
+      font-weight: 700;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .footer-col-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-col-list a,
+    .footer-col-list button {
+      font-size: 14px;
       color: var(--text-muted);
+      text-align: left;
       transition: color 0.2s ease;
     }
 
-    .footer-links a:hover {
+    .footer-col-list a:hover,
+    .footer-col-list button:hover {
       color: var(--text);
+    }
+
+    .vip-form {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .vip-input {
+      flex: 1;
+      height: 42px;
+      padding: 0 14px;
+      border-radius: 10px;
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+    }
+
+    .vip-input:focus { border-color: var(--border-strong); }
+
+    .vip-btn {
+      height: 42px;
+      padding: 0 18px;
+      border-radius: 10px;
+      background: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
     }
 
     .footer-bottom {
@@ -1301,7 +1746,7 @@
     }
 
     /* ==========================================================================
-       12. PRODUCT QUICK VIEW MODAL
+       14. PRODUCT QUICK VIEW MODAL (WITH ZOOM + ACCORDION DETAILS)
        ========================================================================== */
     .modal-overlay {
       position: fixed;
@@ -1316,23 +1761,21 @@
       padding: 20px;
     }
 
-    .modal-overlay.active {
-      display: flex;
-    }
+    .modal-overlay.active { display: flex; }
 
     .quick-modal-card {
       width: 100%;
-      max-width: 960px;
-      max-height: 90vh;
-      background: var(--bg-elevated);
+      max-width: 980px;
+      max-height: 92vh;
+      background: var(--bg-alt);
       border: 1px solid var(--border);
-      border-radius: 20px;
+      border-radius: 22px;
       overflow-y: auto;
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
       position: relative;
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
-      animation: modalEnter 0.35s var(--ease-out-expo);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.6);
+      animation: modalEnter 0.35s var(--ease-expo);
     }
 
     @keyframes modalEnter {
@@ -1340,11 +1783,8 @@
       to { opacity: 1; transform: scale(1) translateY(0); }
     }
 
-    @media (max-width: 820px) {
-      .quick-modal-card {
-        grid-template-columns: 1fr;
-        max-height: 88vh;
-      }
+    @media (max-width: 840px) {
+      .quick-modal-card { grid-template-columns: 1fr; max-height: 88vh; }
     }
 
     .modal-close-btn {
@@ -1362,12 +1802,9 @@
       align-items: center;
       justify-content: center;
       z-index: 10;
-      transition: background 0.2s ease;
     }
 
-    .modal-close-btn:hover {
-      background: var(--border-strong);
-    }
+    .modal-close-btn:hover { background: var(--border-strong); }
 
     .modal-gallery-col {
       padding: 24px;
@@ -1383,7 +1820,7 @@
       aspect-ratio: 1 / 1;
       border-radius: 14px;
       overflow: hidden;
-      background: #0d0d0d;
+      background: #101012;
       border: 1px solid var(--border);
     }
 
@@ -1391,12 +1828,17 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: opacity 0.2s ease, transform 0.35s ease;
+      transition: opacity 0.2s ease, transform 0.3s ease;
       cursor: zoom-in;
     }
 
+    .modal-main-img-box.contain-mode img {
+      object-fit: contain;
+      background: #afafad;
+    }
+
     .modal-main-img-box.zoomed img {
-      transform: scale(1.65);
+      transform: scale(1.75);
       cursor: zoom-out;
     }
 
@@ -1407,20 +1849,18 @@
       width: 34px;
       height: 34px;
       border-radius: 50%;
-      background: rgba(10, 10, 10, 0.7);
+      background: rgba(10, 10, 12, 0.72);
       backdrop-filter: blur(8px);
       color: #ffffff;
       display: flex;
       align-items: center;
       justify-content: center;
       border: 1px solid rgba(255, 255, 255, 0.16);
-      transition: background 0.2s ease;
+      font-size: 18px;
+      z-index: 4;
     }
 
-    .gallery-nav-arrow:hover {
-      background: rgba(10, 10, 10, 0.92);
-    }
-
+    .gallery-nav-arrow:hover { background: rgba(10, 10, 12, 0.94); }
     .gallery-nav-arrow.prev { left: 10px; }
     .gallery-nav-arrow.next { right: 10px; }
 
@@ -1443,20 +1883,12 @@
       transition: opacity 0.2s ease, border-color 0.2s ease;
     }
 
-    .modal-thumb:hover {
-      opacity: 0.9;
-    }
-
     .modal-thumb.active {
       border-color: var(--accent);
       opacity: 1;
     }
 
-    .modal-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+    .modal-thumb img { width: 100%; height: 100%; object-fit: cover; }
 
     .modal-info-col {
       padding: 32px 28px;
@@ -1479,14 +1911,15 @@
       font-size: 26px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.005em;
+      word-spacing: 0.06em;
       margin-bottom: 4px;
     }
 
     .modal-edition {
       font-size: 14px;
       color: var(--text-muted);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .modal-price-row {
@@ -1527,38 +1960,91 @@
       color: var(--sold-out);
     }
 
-    .modal-desc {
-      font-size: 14px;
-      line-height: 1.65;
-      color: var(--text-muted);
-      margin-bottom: 20px;
+    /* Variant + Qty Selector */
+    .modal-controls-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      margin-bottom: 18px;
     }
 
-    .modal-specs-list {
+    .variant-pill {
+      height: 42px;
+      padding: 0 14px;
+      border-radius: 10px;
+      background: var(--pill-bg);
+      border: 1.5px solid var(--text);
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
       display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-bottom: 24px;
-      font-size: 13px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-    }
-
-    .modal-spec-row {
-      display: flex;
+      align-items: center;
       justify-content: space-between;
-      gap: 12px;
     }
 
-    .modal-spec-label {
-      color: var(--text-dim);
+    .qty-stepper {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      height: 42px;
+      overflow: hidden;
+      background: var(--bg);
     }
 
-    .modal-spec-val {
+    .qty-stepper button {
+      width: 34px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
       color: var(--text);
-      font-weight: 600;
-      text-align: right;
     }
+
+    .qty-stepper button:hover { background: var(--pill-bg); }
+
+    .qty-stepper span {
+      min-width: 28px;
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* PDP Modal Accordion */
+    .modal-accordions {
+      border-top: 1px solid var(--border);
+      margin: 10px 0 22px;
+    }
+
+    .acc-item { border-bottom: 1px solid var(--border); }
+
+    .acc-trigger {
+      width: 100%;
+      padding: 13px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .acc-body {
+      display: none;
+      padding-bottom: 14px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .acc-item.open .acc-body { display: block; }
+    .acc-item.open .acc-plus { transform: rotate(45deg); }
+    .acc-plus { transition: transform 0.2s ease; font-size: 16px; }
 
     .modal-actions-stack {
       display: flex;
@@ -1569,31 +2055,28 @@
 
     .modal-add-bag-btn {
       width: 100%;
-      padding: 15px;
+      height: 48px;
       border-radius: 12px;
       background: var(--btn-primary-bg);
       color: var(--btn-primary-text);
       font-family: var(--font-display);
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
-    .modal-add-bag-btn:hover {
-      opacity: 0.9;
-      transform: translateY(-1px);
-    }
+    .modal-add-bag-btn:hover { opacity: 0.9; transform: translateY(-1px); }
 
     .modal-buy-btn {
       width: 100%;
-      padding: 15px;
+      height: 48px;
       border-radius: 12px;
       background: var(--wa-green);
       color: #ffffff;
       font-family: var(--font-display);
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.09em;
       text-transform: uppercase;
@@ -1604,23 +2087,12 @@
       transition: background 0.2s ease, transform 0.2s ease;
     }
 
-    .modal-buy-btn:hover {
-      background: var(--wa-hover);
-      transform: translateY(-1px);
-    }
-
-    .modal-buy-btn.sold-out {
-      background: var(--sold-out);
-    }
-
-    .modal-buy-btn svg {
-      width: 18px;
-      height: 18px;
-      fill: currentColor;
-    }
+    .modal-buy-btn:hover { background: var(--wa-hover); transform: translateY(-1px); }
+    .modal-buy-btn.sold-out { background: var(--sold-out); }
+    .modal-buy-btn svg { width: 18px; height: 18px; fill: currentColor; }
 
     /* ==========================================================================
-       13. SLIDE-OVER SHOPPING BAG DRAWER
+       15. SLIDE-OVER SHOPPING BAG DRAWER
        ========================================================================== */
     .bag-drawer-overlay {
       position: fixed;
@@ -1632,19 +2104,17 @@
       justify-content: flex-end;
     }
 
-    .bag-drawer-overlay.active {
-      display: flex;
-    }
+    .bag-drawer-overlay.active { display: flex; }
 
     .bag-drawer {
       width: 100%;
-      max-width: 420px;
+      max-width: 440px;
       height: 100%;
-      background: var(--bg-elevated);
+      background: var(--bg-alt);
       border-left: 1px solid var(--border);
       display: flex;
       flex-direction: column;
-      animation: drawerSlide 0.35s var(--ease-out-expo);
+      animation: drawerSlide 0.35s var(--ease-expo);
     }
 
     @keyframes drawerSlide {
@@ -1662,10 +2132,32 @@
 
     .bag-header h3 {
       font-family: var(--font-display);
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
+    }
+
+    .bag-shipping-bar {
+      padding: 12px 24px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+    }
+
+    .shipping-bar-track {
+      height: 4px;
+      border-radius: 999px;
+      background: var(--border);
+      margin-top: 6px;
+      overflow: hidden;
+    }
+
+    .shipping-bar-fill {
+      height: 100%;
+      width: 100%;
+      background: var(--wa-green);
+      border-radius: 999px;
     }
 
     .bag-items-list {
@@ -1677,24 +2169,17 @@
       gap: 16px;
     }
 
-    .bag-empty {
-      text-align: center;
-      padding: 60px 20px;
-      color: var(--text-muted);
-      font-size: 14px;
-    }
-
     .bag-item {
       display: grid;
-      grid-template-columns: 72px 1fr;
+      grid-template-columns: 74px 1fr;
       gap: 14px;
       padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
 
     .bag-item-img {
-      width: 72px;
-      height: 88px;
+      width: 74px;
+      height: 92px;
       border-radius: 10px;
       object-fit: cover;
       border: 1px solid var(--border);
@@ -1713,10 +2198,7 @@
       text-transform: uppercase;
     }
 
-    .bag-item-meta {
-      font-size: 12px;
-      color: var(--text-muted);
-    }
+    .bag-item-meta { font-size: 12px; color: var(--text-muted); }
 
     .bag-item-controls {
       display: flex;
@@ -1725,47 +2207,68 @@
       margin-top: 8px;
     }
 
-    .qty-stepper {
-      display: inline-flex;
-      align-items: center;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-
-    .qty-stepper button {
-      width: 28px;
-      height: 28px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      color: var(--text);
-    }
-
-    .qty-stepper button:hover {
-      background: var(--pill-bg);
-    }
-
-    .qty-stepper span {
-      padding: 0 10px;
-      font-family: var(--font-display);
-      font-size: 12px;
-      font-weight: 700;
-    }
-
     .bag-remove-btn {
       font-size: 12px;
       color: var(--text-dim);
       text-decoration: underline;
     }
 
-    .bag-remove-btn:hover {
-      color: var(--sold-out);
+    .bag-remove-btn:hover { color: var(--sold-out); }
+
+    .bag-note-wrap {
+      margin-top: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .bag-note-label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .bag-note-input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .bag-note-input:focus { border-color: var(--border-strong); }
+
+    .bag-upsell {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .bag-upsell-left { display: flex; align-items: center; gap: 10px; }
+
+    .bag-upsell-img {
+      width: 44px;
+      height: 54px;
+      border-radius: 6px;
+      object-fit: cover;
     }
 
     .bag-footer {
-      padding: 20px 24px 26px;
+      padding: 18px 24px 24px;
       border-top: 1px solid var(--border);
       background: var(--bg);
     }
@@ -1774,7 +2277,7 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 6px;
+      margin-bottom: 14px;
     }
 
     .bag-subtotal-label {
@@ -1792,13 +2295,94 @@
       font-weight: 700;
     }
 
-    .bag-shipping-note {
-      font-size: 12px;
-      color: var(--wa-green);
-      margin-bottom: 16px;
+    .bag-copy-btn {
+      width: 100%;
+      margin-top: 8px;
+      padding: 10px;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      text-decoration: underline;
     }
 
-    /* Toast Notification */
+    /* ==========================================================================
+       16. SPOTLIGHT SEARCH OVERLAY (CMD+K)
+       ========================================================================== */
+    .search-overlay {
+      position: fixed;
+      inset: 0;
+      background: var(--overlay);
+      backdrop-filter: blur(12px);
+      z-index: 2200;
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 80px 20px 20px;
+    }
+
+    .search-overlay.active { display: flex; }
+
+    .search-box-card {
+      width: 100%;
+      max-width: 600px;
+      background: var(--bg-alt);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.6);
+      animation: modalEnter 0.28s var(--ease-expo);
+    }
+
+    .search-input-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .search-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-family: var(--font-text);
+      font-size: 16px;
+      outline: none;
+    }
+
+    .search-results {
+      padding: 12px;
+      max-height: 380px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .search-result-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .search-result-row:hover { background: var(--pill-bg); }
+
+    .search-result-img {
+      width: 48px;
+      height: 58px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    /* Toast */
     .toast-banner {
       position: fixed;
       bottom: 24px;
@@ -1806,7 +2390,7 @@
       transform: translateX(-50%) translateY(20px);
       background: var(--text);
       color: var(--bg);
-      padding: 11px 20px;
+      padding: 11px 22px;
       border-radius: 999px;
       font-family: var(--font-display);
       font-size: 12px;
@@ -1816,8 +2400,8 @@
       z-index: 3000;
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s var(--ease-out-expo);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      transition: opacity 0.25s ease, transform 0.25s var(--ease-expo);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
     }
 
     .toast-banner.show {
@@ -1831,71 +2415,81 @@
   <!-- ========================================================================
        CONTINUOUS RIGHT-TO-LEFT TICKER
        ======================================================================== -->
-  <div class="announcement-bar" aria-label="Drop ticker">
+  <div class="announcement-bar" aria-label="Store announcements">
     <div class="ticker-loop">
-      <div class="ticker-node"><span class="ticker-dot"></span> WALLWAVE DROP 01 LIVE</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> 45 × 35" GLOSSY STATEMENT FLAGS</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> ZERO-DAMAGE REINFORCED CORNER LOOPS</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> FREE EXPRESS DELIVERY ACROSS INDIA</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> WHATSAPP ORDERING: +91 8699168853</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> 7-DAY RETURNS: CSWALLWAVE@GMAIL.COM</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> WALLWAVE DROP 01 NOW LIVE</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> 45 &times; 35" GLOSSY STATEMENT WALL FLAGS</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> REINFORCED ZERO-DAMAGE CORNER LOOPS</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> COMPLIMENTARY EXPRESS DELIVERY ACROSS INDIA</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> WHATSAPP DIRECT CONCIERGE: +91 8699168853</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> 7-DAY RETURNS: MAIL CSWALLWAVE@GMAIL.COM (TEAM REVERTS IN 24H)</div>
 
-      <div class="ticker-node"><span class="ticker-dot"></span> WALLWAVE DROP 01 LIVE</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> 45 × 35" GLOSSY STATEMENT FLAGS</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> ZERO-DAMAGE REINFORCED CORNER LOOPS</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> FREE EXPRESS DELIVERY ACROSS INDIA</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> WHATSAPP ORDERING: +91 8699168853</div>
-      <div class="ticker-node"><span class="ticker-dot"></span> 7-DAY RETURNS: CSWALLWAVE@GMAIL.COM</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> WALLWAVE DROP 01 NOW LIVE</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> 45 &times; 35" GLOSSY STATEMENT WALL FLAGS</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> REINFORCED ZERO-DAMAGE CORNER LOOPS</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> COMPLIMENTARY EXPRESS DELIVERY ACROSS INDIA</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> WHATSAPP DIRECT CONCIERGE: +91 8699168853</div>
+      <div class="ticker-node"><span class="ticker-dot"></span> 7-DAY RETURNS: MAIL CSWALLWAVE@GMAIL.COM (TEAM REVERTS IN 24H)</div>
     </div>
   </div>
 
   <!-- ========================================================================
-       STICKY GLASSMORPHIC HEADER
+       3-COLUMN SHOPIFY PLUS STICKY HEADER
        ======================================================================== -->
   <header class="site-header">
     <div class="container">
       <div class="header-inner">
-        <a href="#home" class="brand-wrap">
-          <img src="images/logo.png" alt="WALLWAVE Logo" class="brand-logo-img">
-          <span class="brand-name">WALLWAVE</span>
+
+        <!-- Left Navigation -->
+        <div class="nav-left">
+          <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+
+          <nav aria-label="Primary navigation">
+            <ul class="nav-menu">
+              <li><a href="#drops">Drop 01</a></li>
+              <li><a href="#categories">Categories</a></li>
+              <li><a href="#craftsmanship">Quality &amp; Size</a></li>
+              <li><a href="#lookbook">Lookbook</a></li>
+              <li><a href="#returns">Returns</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- Centered Iconic Chrome Brand Mark -->
+        <a href="#home" class="brand-center" aria-label="WALLWAVE Home">
+          <span class="brand-logo-pill">
+            <img src="images/logo.png" alt="WALLWAVE Logo" class="brand-logo-img">
+          </span>
         </a>
 
-        <nav aria-label="Primary navigation">
-          <ul class="nav-menu">
-            <li><a href="#drops">The Drops</a></li>
-            <li><a href="#craftsmanship">Craftsmanship</a></li>
-            <li><a href="#lookbook">Lookbook</a></li>
-            <li><a href="#returns">Returns</a></li>
-          </ul>
-        </nav>
+        <!-- Right Storefront Utilities -->
+        <div class="header-right">
+          <button class="icon-btn" onclick="openSearch()" aria-label="Search drops" title="Search (Cmd+K)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
 
-        <div class="header-ctrls">
-          <button class="icon-btn" id="themeBtn" aria-label="Toggle Light and Dark Mode" title="Toggle Theme">
+          <button class="icon-btn" id="themeBtn" aria-label="Toggle Light and Dark Mode" title="Toggle Light / Dark Mode">
             <svg id="iconSun" style="display:none;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0z"/></svg>
             <svg id="iconMoon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.3 2a10 10 0 0 0-.19 20 10 10 0 0 0 8.35-4.52.75.75 0 0 0-.68-1.13A8.5 8.5 0 0 1 10.35 6a8.4 8.4 0 0 1 2.39-5.46.75.75 0 0 0-.44-1.29V2z"/></svg>
           </button>
 
-          <button class="icon-btn" onclick="openBagDrawer()" aria-label="Open Shopping Bag" title="Shopping Bag">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-            <span class="bag-count" id="bagCount">0</span>
-          </button>
-
-          <a href="https://wa.me/918699168853?text=Hey%20WALLWAVE%20team!%20%F0%9F%91%8B%20I'd%20like%20to%20order%20from%20Drop%2001." target="_blank" rel="noopener" class="header-wa-pill" aria-label="Chat on WhatsApp">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.12c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.48 3.65-8.13 8.13-8.13 2.17 0 4.21.85 5.75 2.38a8.07 8.07 0 0 1 2.38 5.75c0 4.48-3.65 8.13-8.13 8.13zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.23-.08-.39-.12-.56.12-.17.24-.65.8-.8 1-.15.19-.3.22-.55.1-.24-.12-1.03-.38-1.97-1.21-.73-.65-1.22-1.45-1.36-1.7-.15-.24-.02-.37.1-.49.11-.11.24-.28.37-.42.12-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.45.06-.68.32-.24.25-.9.88-.9 2.15s.92 2.5 1.05 2.67c.12.17 1.81 2.76 4.38 3.87.61.26 1.09.42 1.46.54.62.2 1.18.17 1.62.11.5-.08 1.45-.59 1.65-1.16.2-.58.2-1.07.15-1.16-.06-.11-.2-.18-.44-.3z"/></svg>
-            <span>WhatsApp</span>
-          </a>
-
-          <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          <button class="bag-pill-btn" onclick="openBagDrawer()" aria-label="Open Shopping Bag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="bag-label-txt">Bag</span>
+            <span class="bag-badge-num" id="bagCount">0</span>
           </button>
         </div>
       </div>
     </div>
 
+    <!-- Mobile Nav Drawer -->
     <div class="mobile-nav-drawer" id="mobileNavDrawer">
       <ul class="mobile-nav-list">
-        <li><a href="#drops" onclick="closeMobileNav()">The Drops</a></li>
-        <li><a href="#craftsmanship" onclick="closeMobileNav()">Craftsmanship</a></li>
+        <li><a href="#drops" onclick="closeMobileNav()">Drop 01</a></li>
+        <li><a href="#categories" onclick="closeMobileNav()">Categories</a></li>
+        <li><a href="#craftsmanship" onclick="closeMobileNav()">Quality &amp; Size</a></li>
         <li><a href="#lookbook" onclick="closeMobileNav()">Lookbook</a></li>
         <li><a href="#returns" onclick="closeMobileNav()">Returns &amp; Support</a></li>
       </ul>
@@ -1905,102 +2499,184 @@
   </header>
 
   <!-- ========================================================================
-       EDITORIAL SPLIT HERO
+       FLAGSHIP EDITORIAL SPLIT HERO (INTERACTIVE ROTATING STAGE)
        ======================================================================== -->
   <section class="hero" id="home">
+    <div class="hero-glow"></div>
     <div class="container">
       <div class="hero-grid">
-        <div class="reveal in-view">
-          <div class="hero-eyebrow">
-            <span class="live-dot"></span>
-            <span>Drop 01 // Fall 2026</span>
+
+        <div>
+          <div class="hero-top-meta">
+            <span class="hero-eyebrow"><span class="live-dot"></span> Category 01 // Wall Tapestries</span>
+            <a href="#reviews" class="hero-rating-pill">
+              <span class="hero-rating-stars">★★★★★</span>
+              <span>4.9 / 5.0 Rated</span>
+            </a>
           </div>
 
-          <h1 class="hero-title">Your Space. <span>Your Frequency.</span></h1>
+          <h1 class="hero-title">Wall Art <span>Built Different.</span></h1>
           <p class="hero-desc">
-            High-gloss statement wall flags crafted for bedrooms, dorms, and creative setups. Engineered with rich color saturation and reinforced zero-damage corner loops.
+            Premium glossy-finish wall flags engineered to hit different under room or LED light. Featuring vivid color reproduction and reinforced top corner loops for zero-damage hanging.
           </p>
 
-          <div class="hero-meta-row">
-            <div class="hero-meta-item">
+          <div class="hero-meta-grid">
+            <div>
               <span class="hero-meta-label">Dimensions</span>
-              <span class="hero-meta-val">45 &times; 35 Inches</span>
+              <span class="hero-meta-val">45 &times; 35 In</span>
             </div>
-            <div class="hero-meta-item">
-              <span class="hero-meta-label">Surface</span>
-              <span class="hero-meta-val">High-Shine Gloss</span>
+            <div>
+              <span class="hero-meta-label">Material</span>
+              <span class="hero-meta-val">Satin Gloss</span>
             </div>
-            <div class="hero-meta-item">
+            <div>
               <span class="hero-meta-label">Mounting</span>
               <span class="hero-meta-val">Corner Loops</span>
             </div>
-            <div class="hero-meta-item">
-              <span class="hero-meta-label">Dispatch</span>
-              <span class="hero-meta-val">24h Express</span>
+            <div>
+              <span class="hero-meta-label">Shipping</span>
+              <span class="hero-meta-val">Free Express</span>
             </div>
           </div>
 
           <div class="hero-actions">
             <a href="#drops" class="btn-primary">
-              <span>Explore Drop 01</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+              <span>Shop Drop 01</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
             </a>
-            <a href="#lookbook" class="btn-secondary">View Lookbook</a>
+            <a href="#craftsmanship" class="btn-secondary">Size &amp; Loop Guide</a>
           </div>
         </div>
 
-        <div class="hero-visual-card reveal in-view" onclick="openProductModal('honestly')">
-          <img src="images/godsplan-room.png" alt="Honestly Nevermind Flag in Studio">
-          <div class="hero-visual-caption">
-            <div>
-              <div class="hero-caption-title">Honestly Nevermind Flag</div>
-              <div class="hero-caption-sub">Chrome Drip Typography &bull; 45 &times; 35"</div>
+        <!-- Interactive Live Hero Stage -->
+        <div class="hero-stage" id="heroStage">
+          <div class="hero-stage-dots">
+            <button class="hero-stage-dot active" onclick="setHeroSlide(0)">01</button>
+            <button class="hero-stage-dot" onclick="setHeroSlide(1)">02</button>
+            <button class="hero-stage-dot" onclick="setHeroSlide(2)">03</button>
+          </div>
+
+          <img id="heroStageImg" src="images/godsplan-room.png" alt="Honestly Nevermind Flag in Room" class="hero-stage-img" onclick="openHeroProductModal()">
+
+          <div class="hero-stage-card">
+            <div onclick="openHeroProductModal()" style="cursor:pointer;">
+              <div class="hero-caption-title" id="heroCaptionTitle">Honestly Nevermind Flag</div>
+              <div class="hero-caption-sub" id="heroCaptionSub">Chrome Drip &bull; 45 &times; 35" &bull; ₹2,099</div>
             </div>
-            <div class="hero-caption-price">₹2,099</div>
+            <div class="hero-stage-cta">
+              <button class="hero-stage-btn" onclick="quickAddHeroSlide()">+ Bag</button>
+            </div>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       THE DROPS CATALOG (4 CURATED FLAGS)
+       4-PILLAR TRUST STRIP
+       ========================================================================== -->
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-strip-grid">
+        <div class="trust-strip-item">
+          <div class="trust-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div>
+            <div class="trust-title">High-Shine Sheen</div>
+            <div class="trust-sub">Vivid satin gloss color pop</div>
+          </div>
+        </div>
+
+        <div class="trust-strip-item">
+          <div class="trust-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </div>
+          <div>
+            <div class="trust-title">Zero-Damage Loops</div>
+            <div class="trust-sub">No pins piercing artwork</div>
+          </div>
+        </div>
+
+        <div class="trust-strip-item">
+          <div class="trust-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <div>
+            <div class="trust-title">Rigid Tube Shipping</div>
+            <div class="trust-sub">Free express pan-India delivery</div>
+          </div>
+        </div>
+
+        <div class="trust-strip-item">
+          <div class="trust-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          </div>
+          <div>
+            <div class="trust-title">7-Day Returns</div>
+            <div class="trust-sub">Email cswallwave@gmail.com</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       DROP 01 COLLECTION GRID
        ======================================================================== -->
   <section class="drops-section" id="drops">
     <div class="container">
       <div class="section-head reveal">
         <div>
-          <div class="section-eyebrow">WALLWAVE DROPS</div>
+          <div class="section-eyebrow">CATEGORY 01 // WALL TAPESTRIES</div>
           <h2 class="section-heading">Featured Flags</h2>
         </div>
 
-        <div class="filter-bar" role="tablist" aria-label="Filter drops">
-          <button class="filter-pill active" data-filter="all" onclick="filterDrops('all', this)">All (4)</button>
-          <button class="filter-pill" data-filter="available" onclick="filterDrops('available', this)">In Stock (3)</button>
-          <button class="filter-pill" data-filter="soldout" onclick="filterDrops('soldout', this)">Archived (1)</button>
+        <div class="catalog-toolbar">
+          <div class="filter-bar" role="tablist" aria-label="Filter drops">
+            <button class="filter-pill active" data-filter="all" onclick="filterDrops('all', this)">All (4)</button>
+            <button class="filter-pill" data-filter="available" onclick="filterDrops('available', this)">In Stock (3)</button>
+            <button class="filter-pill" data-filter="soldout" onclick="filterDrops('soldout', this)">Archived (1)</button>
+          </div>
+
+          <select class="sort-select" id="sortSelect" aria-label="Sort products" onchange="sortDrops(this.value)">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="price-asc">Price: Low to High</option>
+          </select>
         </div>
       </div>
 
-      <div class="drops-grid">
+      <div class="drops-grid" id="dropsGrid">
 
-        <!-- PRODUCT 1: HONESTLY NEVERMIND FLAG -->
-        <article class="drop-card reveal" data-status="available" onclick="openProductModal('honestly')">
+        <!-- CARD 1: HONESTLY NEVERMIND FLAG -->
+        <article class="drop-card reveal" data-status="available" data-order="1" data-price="2099" onclick="openProductModal('honestly')">
           <div class="drop-media-box">
             <img src="images/godsplan-room.png" alt="Honestly Nevermind Flag Ambient View" class="drop-img-main" loading="lazy">
             <img src="images/godsplan-flat.png" alt="Honestly Nevermind Flag Artwork" class="drop-img-alt" loading="lazy">
             <span class="drop-badge-tag">New Drop</span>
-            <span class="drop-quick-hint">Quick View</span>
-          </div>
-          <div class="drop-info">
-            <div class="drop-title-row">
-              <h3 class="drop-title">Honestly Nevermind Flag</h3>
+            <button class="wishlist-btn" data-wish="honestly" onclick="event.stopPropagation(); toggleWish('honestly', this)" aria-label="Save Honestly Nevermind Flag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="drop-hover-bar">
+              <span>Quick View &amp; Zoom</span>
+              <span>4 Photos &rarr;</span>
             </div>
-            <p class="drop-edition-note">Chrome Drip Typography &bull; 45 &times; 35"</p>
+          </div>
+
+          <div class="drop-info">
+            <div class="drop-meta-top">
+              <span>WALL FLAG &bull; 45 &times; 35"</span>
+              <span class="drop-mini-rating"><span class="star">★</span> 4.9</span>
+            </div>
+            <h3 class="drop-title">Honestly Nevermind Flag</h3>
+            <p class="drop-edition-note">Chrome Drip Typography &bull; Glossy Satin</p>
 
             <div class="drop-pricing-row">
               <span class="price-current">₹2,099</span>
               <span class="price-mrp">₹2,999</span>
-              <span class="price-save">30% Off</span>
+              <span class="price-save">Save 30%</span>
             </div>
 
             <div class="drop-stock-row">
@@ -2009,9 +2685,7 @@
             </div>
 
             <div class="card-actions" onclick="event.stopPropagation()">
-              <button class="btn-card-bag" onclick="addToBag('honestly')">
-                <span>Add to Bag</span>
-              </button>
+              <button class="btn-card-bag" onclick="addToBag('honestly')">Add to Bag</button>
               <a href="https://wa.me/918699168853?text=Hey%20WALLWAVE%20team!%20%F0%9F%91%8B%20I%20would%20like%20to%20order%20the%20Honestly%20Nevermind%20Flag%20(45x35%20inches)%20for%20%E2%82%B92,099.%20Please%20confirm%20availability%20and%20shipping.%20My%20delivery%20address:%20" target="_blank" rel="noopener" class="btn-card-wa" title="Order directly on WhatsApp" aria-label="Order Honestly Nevermind Flag on WhatsApp">
                 <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.12c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.48 3.65-8.13 8.13-8.13 2.17 0 4.21.85 5.75 2.38a8.07 8.07 0 0 1 2.38 5.75c0 4.48-3.65 8.13-8.13 8.13zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.23-.08-.39-.12-.56.12-.17.24-.65.8-.8 1-.15.19-.3.22-.55.1-.24-.12-1.03-.38-1.97-1.21-.73-.65-1.22-1.45-1.36-1.7-.15-.24-.02-.37.1-.49.11-.11.24-.28.37-.42.12-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.45.06-.68.32-.24.25-.9.88-.9 2.15s.92 2.5 1.05 2.67c.12.17 1.81 2.76 4.38 3.87.61.26 1.09.42 1.46.54.62.2 1.18.17 1.62.11.5-.08 1.45-.59 1.65-1.16.2-.58.2-1.07.15-1.16-.06-.11-.2-.18-.44-.3z"/></svg>
               </a>
@@ -2019,24 +2693,33 @@
           </div>
         </article>
 
-        <!-- PRODUCT 2: TAKE CARE FLAG -->
-        <article class="drop-card reveal" data-status="available" onclick="openProductModal('takecare')">
+        <!-- CARD 2: TAKE CARE FLAG -->
+        <article class="drop-card reveal" data-status="available" data-order="2" data-price="2099" onclick="openProductModal('takecare')">
           <div class="drop-media-box">
             <img src="images/takecare-room.png" alt="Take Care Flag Room View" class="drop-img-main" loading="lazy">
             <img src="images/takecare-flat.jpg" alt="Take Care Flag Artwork" class="drop-img-alt" loading="lazy">
             <span class="drop-badge-tag">Vintage Classic</span>
-            <span class="drop-quick-hint">Quick View</span>
-          </div>
-          <div class="drop-info">
-            <div class="drop-title-row">
-              <h3 class="drop-title">Take Care Flag</h3>
+            <button class="wishlist-btn" data-wish="takecare" onclick="event.stopPropagation(); toggleWish('takecare', this)" aria-label="Save Take Care Flag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="drop-hover-bar">
+              <span>Quick View &amp; Zoom</span>
+              <span>3 Photos &rarr;</span>
             </div>
-            <p class="drop-edition-note">Candlelight &amp; Owl Art &bull; 45 &times; 35"</p>
+          </div>
+
+          <div class="drop-info">
+            <div class="drop-meta-top">
+              <span>WALL FLAG &bull; 45 &times; 35"</span>
+              <span class="drop-mini-rating"><span class="star">★</span> 5.0</span>
+            </div>
+            <h3 class="drop-title">Take Care Flag</h3>
+            <p class="drop-edition-note">Candlelight &amp; Owl Art &bull; Glossy Satin</p>
 
             <div class="drop-pricing-row">
               <span class="price-current">₹2,099</span>
               <span class="price-mrp">₹2,999</span>
-              <span class="price-save">30% Off</span>
+              <span class="price-save">Save 30%</span>
             </div>
 
             <div class="drop-stock-row">
@@ -2045,9 +2728,7 @@
             </div>
 
             <div class="card-actions" onclick="event.stopPropagation()">
-              <button class="btn-card-bag" onclick="addToBag('takecare')">
-                <span>Add to Bag</span>
-              </button>
+              <button class="btn-card-bag" onclick="addToBag('takecare')">Add to Bag</button>
               <a href="https://wa.me/918699168853?text=Hey%20WALLWAVE%20team!%20%F0%9F%91%8B%20I%20would%20like%20to%20order%20the%20Take%20Care%20Flag%20(45x35%20inches)%20for%20%E2%82%B92,099.%20Please%20confirm%20availability%20and%20shipping.%20My%20delivery%20address:%20" target="_blank" rel="noopener" class="btn-card-wa" title="Order directly on WhatsApp" aria-label="Order Take Care Flag on WhatsApp">
                 <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.12c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.48 3.65-8.13 8.13-8.13 2.17 0 4.21.85 5.75 2.38a8.07 8.07 0 0 1 2.38 5.75c0 4.48-3.65 8.13-8.13 8.13zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.23-.08-.39-.12-.56.12-.17.24-.65.8-.8 1-.15.19-.3.22-.55.1-.24-.12-1.03-.38-1.97-1.21-.73-.65-1.22-1.45-1.36-1.7-.15-.24-.02-.37.1-.49.11-.11.24-.28.37-.42.12-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.45.06-.68.32-.24.25-.9.88-.9 2.15s.92 2.5 1.05 2.67c.12.17 1.81 2.76 4.38 3.87.61.26 1.09.42 1.46.54.62.2 1.18.17 1.62.11.5-.08 1.45-.59 1.65-1.16.2-.58.2-1.07.15-1.16-.06-.11-.2-.18-.44-.3z"/></svg>
               </a>
@@ -2055,24 +2736,33 @@
           </div>
         </article>
 
-        <!-- PRODUCT 3: ABSOLUT VODKA FLAG -->
-        <article class="drop-card reveal" data-status="available" onclick="openProductModal('vodka')">
+        <!-- CARD 3: ABSOLUT VODKA FLAG -->
+        <article class="drop-card reveal" data-status="available" data-order="3" data-price="2099" onclick="openProductModal('vodka')">
           <div class="drop-media-box">
             <img src="images/vodka-room.png" alt="Absolut Vodka Flag Room View" class="drop-img-main" loading="lazy">
-            <img src="images/vodka-flat.png" alt="Absolut Vodka Flag Artwork" class="drop-img-alt" loading="lazy">
+            <img src="images/vodka-best.png" alt="Absolut Vodka Flag Flat Lay" class="drop-img-alt" loading="lazy">
             <span class="drop-badge-tag">Minimalist Icon</span>
-            <span class="drop-quick-hint">Quick View</span>
-          </div>
-          <div class="drop-info">
-            <div class="drop-title-row">
-              <h3 class="drop-title">Absolut Vodka Flag</h3>
+            <button class="wishlist-btn" data-wish="vodka" onclick="event.stopPropagation(); toggleWish('vodka', this)" aria-label="Save Absolut Vodka Flag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="drop-hover-bar">
+              <span>Quick View &amp; Zoom</span>
+              <span>5 Photos &rarr;</span>
             </div>
-            <p class="drop-edition-note">Original Edition &bull; 45 &times; 35"</p>
+          </div>
+
+          <div class="drop-info">
+            <div class="drop-meta-top">
+              <span>WALL FLAG &bull; 45 &times; 35"</span>
+              <span class="drop-mini-rating"><span class="star">★</span> 4.9</span>
+            </div>
+            <h3 class="drop-title">Absolut Vodka Flag</h3>
+            <p class="drop-edition-note">Original Edition &bull; Lacquered Sheen</p>
 
             <div class="drop-pricing-row">
               <span class="price-current">₹2,099</span>
               <span class="price-mrp">₹2,999</span>
-              <span class="price-save">30% Off</span>
+              <span class="price-save">Save 30%</span>
             </div>
 
             <div class="drop-stock-row">
@@ -2081,9 +2771,7 @@
             </div>
 
             <div class="card-actions" onclick="event.stopPropagation()">
-              <button class="btn-card-bag" onclick="addToBag('vodka')">
-                <span>Add to Bag</span>
-              </button>
+              <button class="btn-card-bag" onclick="addToBag('vodka')">Add to Bag</button>
               <a href="https://wa.me/918699168853?text=Hey%20WALLWAVE%20team!%20%F0%9F%91%8B%20I%20would%20like%20to%20order%20the%20Absolut%20Vodka%20Flag%20(45x35%20inches)%20for%20%E2%82%B92,099.%20Please%20confirm%20availability%20and%20shipping.%20My%20delivery%20address:%20" target="_blank" rel="noopener" class="btn-card-wa" title="Order directly on WhatsApp" aria-label="Order Absolut Vodka Flag on WhatsApp">
                 <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.12c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.48 3.65-8.13 8.13-8.13 2.17 0 4.21.85 5.75 2.38a8.07 8.07 0 0 1 2.38 5.75c0 4.48-3.65 8.13-8.13 8.13zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.23-.08-.39-.12-.56.12-.17.24-.65.8-.8 1-.15.19-.3.22-.55.1-.24-.12-1.03-.38-1.97-1.21-.73-.65-1.22-1.45-1.36-1.7-.15-.24-.02-.37.1-.49.11-.11.24-.28.37-.42.12-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.45.06-.68.32-.24.25-.9.88-.9 2.15s.92 2.5 1.05 2.67c.12.17 1.81 2.76 4.38 3.87.61.26 1.09.42 1.46.54.62.2 1.18.17 1.62.11.5-.08 1.45-.59 1.65-1.16.2-.58.2-1.07.15-1.16-.06-.11-.2-.18-.44-.3z"/></svg>
               </a>
@@ -2091,19 +2779,28 @@
           </div>
         </article>
 
-        <!-- PRODUCT 4: KARAN AUJLA FLAG (SOLD OUT) -->
-        <article class="drop-card sold-out-card reveal" data-status="soldout" onclick="openProductModal('karan')">
+        <!-- CARD 4: KARAN AUJLA FLAG (SOLD OUT) -->
+        <article class="drop-card sold-out-card reveal" data-status="soldout" data-order="4" data-price="1999" onclick="openProductModal('karan')">
           <div class="drop-media-box">
             <img src="images/karan-flag-flat.png" alt="Karan Aujla Four You Tapestry with Hanging Loops" class="drop-img-main" loading="lazy">
-            <img src="images/tapestry-room.jpg" alt="Karan Aujla Tapestry Room View" class="drop-img-alt" loading="lazy">
+            <img src="images/tapestry-wall.png" alt="Karan Aujla Four You Tapestry on Bedroom Wall" class="drop-img-alt" loading="lazy">
             <span class="drop-badge-tag sold-out">Sold Out</span>
-            <span class="drop-quick-hint">View Archive</span>
-          </div>
-          <div class="drop-info">
-            <div class="drop-title-row">
-              <h3 class="drop-title">Karan Aujla Flag</h3>
+            <button class="wishlist-btn" data-wish="karan" onclick="event.stopPropagation(); toggleWish('karan', this)" aria-label="Save Karan Aujla Flag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="drop-hover-bar">
+              <span>Inspect Archive</span>
+              <span>3 Photos &rarr;</span>
             </div>
-            <p class="drop-edition-note">"Four You" Edition &bull; Metallic Print</p>
+          </div>
+
+          <div class="drop-info">
+            <div class="drop-meta-top">
+              <span>WALL FLAG &bull; 45 &times; 35"</span>
+              <span class="drop-mini-rating"><span class="star">★</span> 5.0</span>
+            </div>
+            <h3 class="drop-title">Karan Aujla Flag</h3>
+            <p class="drop-edition-note">"Four You" Edition &bull; Collector Print</p>
 
             <div class="drop-pricing-row">
               <span class="price-current">₹1,999</span>
@@ -2120,8 +2817,8 @@
               <a href="https://wa.me/918699168853?text=Hey%20WALLWAVE!%20%F0%9F%91%8B%20Please%20notify%20me%20when%20the%20Karan%20Aujla%20Four%20You%20Flag%20restocks." target="_blank" rel="noopener" class="btn-card-bag sold-out">
                 <span>Notify on Restock</span>
               </a>
-              <button class="btn-card-bag sold-out" style="width:40px; padding:0;" onclick="openProductModal('karan')" aria-label="View Karan Aujla Flag details">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <button class="btn-card-bag sold-out" style="width:40px; padding:0;" onclick="openProductModal('karan')" aria-label="Inspect Karan Aujla Flag">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
               </button>
             </div>
           </div>
@@ -2132,54 +2829,120 @@
   </section>
 
   <!-- ========================================================================
-       CRAFTSMANSHIP & DETAILS
+       CATEGORIES ROADMAP ("TAPESTRY IS A CATEGORY & MORE COMING SOON")
        ======================================================================== -->
-  <section class="craft-section" id="craftsmanship">
+  <section class="categories-section" id="categories">
     <div class="container">
       <div class="reveal">
-        <div class="section-eyebrow">BUILT DIFFERENT</div>
-        <h2 class="section-heading">Engineered for Walls</h2>
+        <div class="section-eyebrow">BRAND UNIVERSE</div>
+        <h2 class="section-heading">Category Roadmap</h2>
       </div>
 
-      <div class="craft-grid">
-        <div class="craft-card reveal">
-          <div class="craft-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <div class="categories-grid">
+        <div class="cat-card live reveal" onclick="document.getElementById('drops').scrollIntoView({behavior:'smooth'})">
+          <div>
+            <div class="cat-top">
+              <span class="cat-num">01 / CATEGORY</span>
+              <span class="cat-status">Live Now</span>
+            </div>
+            <h3 class="cat-name">Wall Flags</h3>
+            <p class="cat-desc">45 &times; 35" lustrous high-shine flags with reinforced corner loops.</p>
           </div>
-          <div class="craft-num">01 / FINISH</div>
-          <h3 class="craft-title">High-Shine Sheen</h3>
-          <p class="craft-text">
-            Crafted from high-density lustrous fabric that reflects ambient and neon lighting with rich depth. Colors stay vivid without dulling.
-          </p>
+          <span class="cat-link">Shop 4 Drops &rarr;</span>
         </div>
 
-        <div class="craft-card reveal">
-          <div class="craft-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        <div class="cat-card reveal" onclick="requestNotify('Heavyweight Tufted Rugs')">
+          <div>
+            <div class="cat-top">
+              <span class="cat-num">02 / CATEGORY</span>
+              <span class="cat-status">Coming Soon</span>
+            </div>
+            <h3 class="cat-name">Tufted Rugs</h3>
+            <p class="cat-desc">1500 GSM heavyweight graphic floor pieces for bedrooms &amp; studios.</p>
           </div>
-          <div class="craft-num">02 / MOUNTING</div>
-          <h3 class="craft-title">Zero-Damage Loops</h3>
-          <p class="craft-text">
-            Reinforced loops sewn at the top corners allow instant hanging with command hooks, pins, or string without piercing the artwork.
-          </p>
+          <span class="cat-link">Join Early Access &rarr;</span>
         </div>
 
-        <div class="craft-card reveal">
-          <div class="craft-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        <div class="cat-card reveal" onclick="requestNotify('Ambient Neon & Lighting')">
+          <div>
+            <div class="cat-top">
+              <span class="cat-num">03 / CATEGORY</span>
+              <span class="cat-status">In Production</span>
+            </div>
+            <h3 class="cat-name">Neon Lighting</h3>
+            <p class="cat-desc">Custom-cut LED acrylic signs engineered to pair beside your flag.</p>
           </div>
-          <div class="craft-num">03 / PACKAGING</div>
-          <h3 class="craft-title">Rigid Tube Dispatch</h3>
-          <p class="craft-text">
-            Every flag is rolled cleanly and shipped in heavy-duty protective mailing tubes, arriving crease-free and ready to mount.
-          </p>
+          <span class="cat-link">Join Early Access &rarr;</span>
+        </div>
+
+        <div class="cat-card reveal" onclick="requestNotify('Archival Framed Prints')">
+          <div>
+            <div class="cat-top">
+              <span class="cat-num">04 / CATEGORY</span>
+              <span class="cat-status">Concept Stage</span>
+            </div>
+            <h3 class="cat-name">Framed Prints</h3>
+            <p class="cat-desc">Limited serialized posters and anodized desk collectibles.</p>
+          </div>
+          <span class="cat-link">Join Early Access &rarr;</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       LOOKBOOK
+       INTERACTIVE QUALITY & SIZE PROOF (WITH MACRO CORNER LOOP PHOTO)
+       ======================================================================== -->
+  <section class="craft-section" id="craftsmanship">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-eyebrow">BUILT DIFFERENT</div>
+        <h2 class="section-heading">Size &amp; Craftsmanship</h2>
+      </div>
+
+      <div class="craft-showcase">
+        <div class="craft-media-frame reveal" id="craftMediaFrame">
+          <img id="craftImg" src="images/takecare-loop.jpg" alt="Macro detail of reinforced stitched corner loop and glossy satin fabric">
+          <span class="craft-media-label" id="craftLabel">Macro Detail // Reinforced Stitched Corner Loop</span>
+        </div>
+
+        <div class="craft-tabs-stack reveal">
+          <button class="craft-tab-card active" onclick="switchCraftTab(this, 'images/takecare-loop.jpg', 'Macro Detail // Reinforced Stitched Corner Loop', 'Macro detail of reinforced stitched corner loop and glossy satin fabric')">
+            <div class="craft-tab-head">
+              <span class="craft-tab-title">01. Reinforced Top Corner Loops</span>
+              <span class="craft-tab-tag">Inspect Macro</span>
+            </div>
+            <p class="craft-tab-desc">
+              Sewn braided cord loops at the top corners let you hang your flag cleanly on adhesive Command hooks, small pins, or string — zero holes driven through the artwork itself.
+            </p>
+          </button>
+
+          <button class="craft-tab-card" onclick="switchCraftTab(this, 'images/vodka-size.jpg', 'Scale Guide // 45 × 35 Inches (114 × 89 cm)', 'Flag dimension diagram showing 45 inches width by 35 inches height')">
+            <div class="craft-tab-head">
+              <span class="craft-tab-title">02. Proportional 45 &times; 35" Statement Fit</span>
+              <span class="craft-tab-tag">View Dimensions</span>
+            </div>
+            <p class="craft-tab-desc">
+              Measuring 45 inches wide by 35 inches tall (114 &times; 89 cm), each flag spans cleanly above single beds, studio desks, dorm headboards, or turntable stations.
+            </p>
+          </button>
+
+          <button class="craft-tab-card" onclick="switchCraftTab(this, 'images/vodka-best.png', 'Surface // Luminous Satin Gloss & Deep Contrast', 'Flat lay of glossy satin fabric sheen under natural light')">
+            <div class="craft-tab-head">
+              <span class="craft-tab-title">03. High-Shine Satin &amp; Easy Wash Care</span>
+              <span class="craft-tab-tag">Inspect Sheen</span>
+            </div>
+            <p class="craft-tab-desc">
+              High-density lustrous weave catches ambient warm lamps and studio RGBs without pixelation or glare. Spot clean or gently hand wash in cold water with mild detergent; ships wrinkle-free in rigid mailing tubes.
+            </p>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4-TILE LOOKBOOK
        ======================================================================== -->
   <section class="lookbook-section" id="lookbook">
     <div class="container">
@@ -2192,7 +2955,7 @@
         <div class="lookbook-card reveal" onclick="openProductModal('honestly')">
           <img src="images/godsplan-room.png" alt="Honestly Nevermind Flag in Studio Setup" loading="lazy">
           <div class="lookbook-overlay">
-            <span class="lookbook-tag">Studio Setup</span>
+            <span class="lookbook-tag">Ambient Studio &bull; ₹2,099</span>
             <h4 class="lookbook-title">Honestly Nevermind Flag</h4>
           </div>
         </div>
@@ -2200,7 +2963,7 @@
         <div class="lookbook-card reveal" onclick="openProductModal('takecare')">
           <img src="images/takecare-room.png" alt="Take Care Flag in Bedroom Setup" loading="lazy">
           <div class="lookbook-overlay">
-            <span class="lookbook-tag">Vinyl Bedroom Corner</span>
+            <span class="lookbook-tag">Vinyl Corner &bull; ₹2,099</span>
             <h4 class="lookbook-title">Take Care Flag</h4>
           </div>
         </div>
@@ -2208,8 +2971,76 @@
         <div class="lookbook-card reveal" onclick="openProductModal('vodka')">
           <img src="images/vodka-room.png" alt="Absolut Vodka Flag in Minimal Setup" loading="lazy">
           <div class="lookbook-overlay">
-            <span class="lookbook-tag">Clean Minimal</span>
+            <span class="lookbook-tag">Minimal Headboard &bull; ₹2,099</span>
             <h4 class="lookbook-title">Absolut Vodka Flag</h4>
+          </div>
+        </div>
+
+        <div class="lookbook-card reveal" onclick="openProductModal('karan')">
+          <img src="images/tapestry-wall.png" alt="Karan Aujla Four You Flag in Bedroom" loading="lazy">
+          <div class="lookbook-overlay">
+            <span class="lookbook-tag">Sold Out Archive &bull; ₹1,999</span>
+            <h4 class="lookbook-title">Karan Aujla Flag</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       VERIFIED REVIEWS
+       ======================================================================== -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-head reveal" style="margin-bottom: 10px;">
+        <div>
+          <div class="section-eyebrow">COLLECTOR FEEDBACK</div>
+          <h2 class="section-heading">Verified Spaces</h2>
+        </div>
+
+        <div class="reviews-summary-badge">
+          <span style="color:var(--gold); letter-spacing:2px;">★★★★★</span>
+          <span>4.9 / 5.0 Across 140+ Orders</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "Way thicker and shinier than normal posters or cheap cotton wall hangings. Used two adhesive hooks on the sewn loops — zero wall marks in my hostel room."
+            </p>
+          </div>
+          <div class="review-author-row">
+            <span class="review-name">Arjun S. &bull; Delhi</span>
+            <span class="review-verified">Verified &bull; Honestly Nevermind</span>
+          </div>
+        </div>
+
+        <div class="review-card reveal">
+          <div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "Came rolled inside a crush-proof tube with zero fold creases. The print sharpness on the Take Care cover under warm bedside lamps is unreal."
+            </p>
+          </div>
+          <div class="review-author-row">
+            <span class="review-name">Kabir M. &bull; Mumbai</span>
+            <span class="review-verified">Verified &bull; Take Care Flag</span>
+          </div>
+        </div>
+
+        <div class="review-card reveal">
+          <div>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "Ordered two pieces directly on WhatsApp and got dispatch tracking the next morning. The crisp white contrast on the Absolut Vodka flag anchors my whole wall."
+            </p>
+          </div>
+          <div class="review-author-row">
+            <span class="review-name">Rhea K. &bull; Bengaluru</span>
+            <span class="review-verified">Verified &bull; Absolut Vodka</span>
           </div>
         </div>
       </div>
@@ -2222,38 +3053,38 @@
   <section class="support-section" id="returns">
     <div class="container">
       <div class="reveal">
-        <div class="section-eyebrow">CARE &amp; POLICIES</div>
+        <div class="section-eyebrow">CUSTOMER PROMISE</div>
         <h2 class="section-heading">Ordering &amp; Returns</h2>
       </div>
 
       <div class="support-grid">
         <div class="support-card reveal">
           <div class="support-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
           </div>
           <h3 class="support-title">7-Day Return Policy</h3>
           <p class="support-text">
-            Hassle-free returns on all drops. To initiate a return, mail us at <a href="mailto:cswallwave@gmail.com" class="support-link" onclick="copyEmail(event)">cswallwave@gmail.com</a>. Our team will revert back within 24 hours.
+            To initiate a return or exchange, simply mail us at <a href="mailto:cswallwave@gmail.com" class="support-link" onclick="copyEmail()">cswallwave@gmail.com</a>. Our team will revert back to you within 24 hours.
           </p>
         </div>
 
         <div class="support-card reveal">
           <div class="support-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
           </div>
           <h3 class="support-title">WhatsApp Concierge</h3>
           <p class="support-text">
-            Direct personal service at <a href="https://wa.me/918699168853" target="_blank" rel="noopener" class="support-link">+91 8699168853</a>. Confirm your delivery address and receive tracking updates directly on WhatsApp.
+            Direct personal service at <a href="https://wa.me/918699168853" target="_blank" rel="noopener" class="support-link">+91 8699168853</a>. Verify stock, confirm shipping address, and receive tracking numbers in real time.
           </p>
         </div>
 
         <div class="support-card reveal">
           <div class="support-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
           </div>
-          <h3 class="support-title">Fabric Maintenance</h3>
+          <h3 class="support-title">Fabric Care</h3>
           <p class="support-text">
-            Spot clean or gently hand wash in cold water with mild detergent. Avoid harsh detergents or bleach to preserve the high-shine glossy coating.
+            Spot clean or gently hand wash in cold water with mild soap. Avoid harsh detergents or bleaching agents to keep the high-shine gloss crisp.
           </p>
         </div>
       </div>
@@ -2261,40 +3092,71 @@
   </section>
 
   <!-- ========================================================================
-       MINIMAL FOOTER
+       FLAGSHIP FOOTER
        ======================================================================== -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-flex">
-        <div class="footer-brand">
-          <img src="images/logo.png" alt="WALLWAVE" style="height:28px; width:auto;">
-          <span style="font-family:var(--font-display); font-weight:700; font-size:17px; letter-spacing:0.1em;">WALLWAVE</span>
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand-logo-pill" style="display:inline-flex;">
+            <img src="images/logo.png" alt="WALLWAVE" style="height:36px; width:auto;">
+          </a>
+          <p class="footer-manifesto">
+            Your space. Your frequency. Premium glossy statement flags and interior streetwear objects — designed in India, shipped pan-India.
+          </p>
+          <a href="https://instagram.com/wallwave.in" target="_blank" rel="noopener" style="font-family:var(--font-display); font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; text-decoration:underline;">
+            Instagram @wallwave.in
+          </a>
         </div>
 
-        <ul class="footer-links">
-          <li><a href="#drops">Drops</a></li>
-          <li><a href="mailto:cswallwave@gmail.com">cswallwave@gmail.com</a></li>
-          <li><a href="https://wa.me/918699168853" target="_blank" rel="noopener">+91 8699168853</a></li>
-          <li><a href="https://instagram.com/wallwave.in" target="_blank" rel="noopener">@wallwave.in</a></li>
-        </ul>
+        <div>
+          <div class="footer-col-title">Drop 01 Flags</div>
+          <ul class="footer-col-list">
+            <li><button onclick="openProductModal('honestly')">Honestly Nevermind — ₹2,099</button></li>
+            <li><button onclick="openProductModal('takecare')">Take Care Flag — ₹2,099</button></li>
+            <li><button onclick="openProductModal('vodka')">Absolut Vodka — ₹2,099</button></li>
+            <li><button onclick="openProductModal('karan')">Karan Aujla (Sold Out)</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Support</div>
+          <ul class="footer-col-list">
+            <li><a href="mailto:cswallwave@gmail.com">cswallwave@gmail.com</a></li>
+            <li><a href="https://wa.me/918699168853" target="_blank" rel="noopener">WhatsApp: +91 8699168853</a></li>
+            <li><a href="#craftsmanship">Size &amp; Hanging Guide</a></li>
+            <li><a href="#returns">7-Day Return Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Drop 02 Early Access</div>
+          <p style="font-size:13px; color:var(--text-muted); line-height:1.5;">
+            Get notified before Rugs, Neon Signs, and restocks go live.
+          </p>
+          <form class="vip-form" onsubmit="handleVipSignup(event)">
+            <input type="text" class="vip-input" id="vipInput" placeholder="Phone or email..." required aria-label="Phone number or email for early access">
+            <button type="submit" class="vip-btn">Notify</button>
+          </form>
+        </div>
       </div>
 
       <div class="footer-bottom">
         <div>&copy; 2026 WALLWAVE. All rights reserved.</div>
-        <div>Returns &amp; Support: cswallwave@gmail.com</div>
+        <div>Returns &amp; Enquiries: cswallwave@gmail.com</div>
       </div>
     </div>
   </footer>
 
   <!-- ========================================================================
-       PRODUCT QUICK VIEW MODAL
+       PRODUCT QUICK VIEW MODAL (WITH ZOOM, STEPPER & ACCORDIONS)
        ======================================================================== -->
   <div class="modal-overlay" id="quickModal" onclick="closeProductModal()">
     <div class="quick-modal-card" onclick="event.stopPropagation()" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="modal-close-btn" onclick="closeProductModal()" aria-label="Close modal">&times;</button>
 
       <div class="modal-gallery-col">
-        <div class="modal-main-img-box" id="modalMainBox" onclick="toggleZoom()">
+        <div class="modal-main-img-box" id="modalMainBox" onclick="toggleZoom()" onmousemove="panZoom(event)">
           <img id="modalMainImg" src="images/godsplan-room.png" alt="Flag Preview">
           <button class="gallery-nav-arrow prev" onclick="event.stopPropagation(); stepGallery(-1)" aria-label="Previous image">&#8249;</button>
           <button class="gallery-nav-arrow next" onclick="event.stopPropagation(); stepGallery(1)" aria-label="Next image">&#8250;</button>
@@ -2305,36 +3167,58 @@
       <div class="modal-info-col">
         <span class="modal-tag" id="modalTag">DROP 01 // EXCLUSIVE</span>
         <h3 class="modal-title" id="modalTitle">Honestly Nevermind Flag</h3>
-        <p class="modal-edition" id="modalSubtitle">Chrome Drip Typography &bull; 45 &times; 35"</p>
+        <p class="modal-edition" id="modalSubtitle">Chrome Drip Typography &bull; 45 &times; 35 Inches</p>
 
         <div class="modal-price-row">
           <span class="modal-price-current" id="modalPriceCurrent">₹2,099</span>
           <span class="modal-price-mrp" id="modalPriceMrp">₹2,999</span>
+          <span class="price-save" id="modalSaveBadge" style="margin-left:auto;">Save 30%</span>
         </div>
 
         <div class="modal-stock-badge" id="modalStockBadge">
           <span class="stock-dot"></span>
-          <span id="modalStockText">Only 4 left in stock</span>
+          <span id="modalStockText">Only 4 left in stock — Dispatches within 24h</span>
         </div>
 
-        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-controls-row" id="modalControlsRow">
+          <div class="variant-pill">
+            <span>45 &times; 35 Inches (114 &times; 89 cm)</span>
+            <span style="color:var(--wa-green);">✔ Standard</span>
+          </div>
+          <div class="qty-stepper" aria-label="Quantity">
+            <button type="button" onclick="stepModalQty(-1)" aria-label="Decrease">&minus;</button>
+            <span id="modalQtyVal">1</span>
+            <button type="button" onclick="stepModalQty(1)" aria-label="Increase">+</button>
+          </div>
+        </div>
 
-        <div class="modal-specs-list">
-          <div class="modal-spec-row">
-            <span class="modal-spec-label">Size</span>
-            <span class="modal-spec-val">45 &times; 35 Inches (114 &times; 89 cm)</span>
+        <div class="modal-accordions">
+          <div class="acc-item open">
+            <button class="acc-trigger" onclick="toggleAcc(this)">
+              <span>Product Description</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-body" id="modalDesc"></div>
           </div>
-          <div class="modal-spec-row">
-            <span class="modal-spec-label">Material</span>
-            <span class="modal-spec-val">Lustrous Glossy Fabric</span>
+
+          <div class="acc-item">
+            <button class="acc-trigger" onclick="toggleAcc(this)">
+              <span>Corner Loops &amp; Care</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-body">
+              Reinforced braided cord loops sewn at the top corners allow effortless mounting with hooks or string without damaging your wall or piercing the fabric. Spot clean or hand wash gently in cold water.
+            </div>
           </div>
-          <div class="modal-spec-row">
-            <span class="modal-spec-label">Mounting</span>
-            <span class="modal-spec-val">Reinforced Top Corner Loops</span>
-          </div>
-          <div class="modal-spec-row">
-            <span class="modal-spec-label">Returns</span>
-            <span class="modal-spec-val">7 Days via cswallwave@gmail.com</span>
+
+          <div class="acc-item">
+            <button class="acc-trigger" onclick="toggleAcc(this)">
+              <span>Shipping &amp; 7-Day Returns</span>
+              <span class="acc-plus">+</span>
+            </button>
+            <div class="acc-body">
+              Ships rolled inside rigid protective mailing tubes within 24h (Free Express Delivery across India). To initiate a return within 7 days, email <strong>cswallwave@gmail.com</strong> — our team reverts within 24h.
+            </div>
           </div>
         </div>
 
@@ -2359,27 +3243,45 @@
         <button class="icon-btn" onclick="closeBagDrawer()" aria-label="Close bag">&times;</button>
       </div>
 
+      <div class="bag-shipping-bar" id="bagShippingBar">
+        <span style="color:var(--wa-green); font-weight:600;">✓ Complimentary Express Tube Delivery Unlocked</span>
+        <div class="shipping-bar-track"><div class="shipping-bar-fill"></div></div>
+      </div>
+
       <div class="bag-items-list" id="bagItemsList"></div>
 
       <div class="bag-footer" id="bagFooter" style="display:none;">
         <div class="bag-subtotal-row">
-          <span class="bag-subtotal-label">Subtotal</span>
+          <span class="bag-subtotal-label">Order Total (Free Shipping)</span>
           <span class="bag-subtotal-val" id="bagSubtotalVal">₹0</span>
         </div>
-        <div class="bag-shipping-note">Complimentary Express Delivery Included</div>
         <a id="bagCheckoutBtn" href="https://wa.me/918699168853" target="_blank" rel="noopener" class="modal-buy-btn">
           <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.12c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.48 3.65-8.13 8.13-8.13 2.17 0 4.21.85 5.75 2.38a8.07 8.07 0 0 1 2.38 5.75c0 4.48-3.65 8.13-8.13 8.13zm4.46-6.08c-.24-.12-1.45-.71-1.67-.8-.23-.08-.39-.12-.56.12-.17.24-.65.8-.8 1-.15.19-.3.22-.55.1-.24-.12-1.03-.38-1.97-1.21-.73-.65-1.22-1.45-1.36-1.7-.15-.24-.02-.37.1-.49.11-.11.24-.28.37-.42.12-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.45.06-.68.32-.24.25-.9.88-.9 2.15s.92 2.5 1.05 2.67c.12.17 1.81 2.76 4.38 3.87.61.26 1.09.42 1.46.54.62.2 1.18.17 1.62.11.5-.08 1.45-.59 1.65-1.16.2-.58.2-1.07.15-1.16-.06-.11-.2-.18-.44-.3z"/></svg>
-          <span>Checkout on WhatsApp</span>
+          <span>Checkout on WhatsApp &rarr;</span>
         </a>
+        <button type="button" class="bag-copy-btn" onclick="copyBagSummary()">Copy Order Summary</button>
       </div>
     </div>
   </div>
 
-  <!-- Toast Banner -->
+  <!-- ========================================================================
+       SPOTLIGHT SEARCH OVERLAY
+       ======================================================================== -->
+  <div class="search-overlay" id="searchOverlay" onclick="closeSearch()">
+    <div class="search-box-card" onclick="event.stopPropagation()" role="dialog" aria-modal="true" aria-label="Search drops">
+      <div class="search-input-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="searchInput" class="search-input" placeholder="Search flags (Honestly Nevermind, Take Care, Absolut, Karan)..." oninput="renderSearchResults(this.value)">
+        <button class="icon-btn" style="width:30px;height:30px;" onclick="closeSearch()" aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
   <div class="toast-banner" id="toastBanner">Added to bag</div>
 
   <!-- ========================================================================
-       JAVASCRIPT: MODAL, GALLERY, BAG, FILTER & THEME ENGINE
+       JAVASCRIPT ENGINE
        ======================================================================== -->
   <script>
     const PRODUCTS = {
@@ -2391,8 +3293,10 @@
         priceNum: 2099,
         price: "₹2,099",
         mrp: "₹2,999",
+        discountLabel: "Save 30%",
         stockText: "Only 4 left in stock — Dispatches within 24h",
         isSoldOut: false,
+        keywords: "honestly nevermind chrome drip rainbow black flag tapestry",
         desc: "Make a statement without saying a word. HONESTLY NEVERMIND flag brings together bold chrome drip typography and vivid color pop that stands out under any lighting. For music lovers, streetwear enthusiasts, and anyone who likes their room to reflect their true frequency.",
         btnText: "Instant Order Via WhatsApp — ₹2,099",
         waMsg: "Hey WALLWAVE team! 👋 I would like to order the Honestly Nevermind Flag (45x35 inches) for ₹2,099. Please confirm availability and shipping. My delivery address: ",
@@ -2411,9 +3315,11 @@
         priceNum: 2099,
         price: "₹2,099",
         mrp: "₹2,999",
+        discountLabel: "Save 30%",
         stockText: "Only 3 left in stock — Dispatches within 24h",
         isSoldOut: false,
-        desc: "Make a statement without saying a word. TAKE CARE flag brings together the iconic album cover art in museum-grade clarity across a 45×35 spread. Golden candlelight tones, classic owl insignia, and deep contrast engineered for bedrooms, gaming setups, and studios.",
+        keywords: "take care vintage gold candle owl flag tapestry",
+        desc: "Make a statement without saying a word. TAKE CARE flag brings together iconic album cover art in museum-grade clarity across a 45x35 spread. Golden candlelight tones, classic owl insignia, and deep contrast engineered for bedrooms, gaming setups, and studios.",
         btnText: "Instant Order Via WhatsApp — ₹2,099",
         waMsg: "Hey WALLWAVE team! 👋 I would like to order the Take Care Flag (45x35 inches) for ₹2,099. Please confirm availability and shipping. My delivery address: ",
         images: [
@@ -2426,19 +3332,21 @@
         id: 'vodka',
         title: "Absolut Vodka Flag",
         tag: "MINIMALIST ICON",
-        subtitle: "Original Vodka Edition &bull; High-Shine Sheen",
+        subtitle: "Original Edition &bull; Crisp Contrast & Lacquered Sheen",
         priceNum: 2099,
         price: "₹2,099",
         mrp: "₹2,999",
+        discountLabel: "Save 30%",
         stockText: "Only 5 left in stock — Dispatches within 24h",
         isSoldOut: false,
-        desc: "Crisp whites, deep contrast, and that unmistakable silhouette rendered in full detail across a 45×35 spread. Not a poster. A centerpiece. The glossy finish gives it a high-shine, almost lacquered look that holds up under any light.",
+        keywords: "absolut vodka white blue minimal flag tapestry",
+        desc: "Crisp whites, deep contrast, and that unmistakable silhouette rendered in full detail across a 45x35 spread. Not a poster. A centerpiece. The glossy finish gives it a high-shine, almost lacquered look that holds up under any light.",
         btnText: "Instant Order Via WhatsApp — ₹2,099",
         waMsg: "Hey WALLWAVE team! 👋 I would like to order the Absolut Vodka Flag (45x35 inches) for ₹2,099. Please confirm availability and shipping. My delivery address: ",
         images: [
           "images/vodka-room.png",
-          "images/vodka-flat.png",
           "images/vodka-best.png",
+          "images/vodka-flat.png",
           "images/vodka-size.jpg",
           "images/vodka-loop.jpg"
         ]
@@ -2451,41 +3359,108 @@
         priceNum: 1999,
         price: "₹1,999",
         mrp: "₹3,499",
+        discountLabel: "Sold Out",
         stockText: "Currently Sold Out — Next drop in progress",
         isSoldOut: true,
+        keywords: "karan aujla four you ikky sold out tapestry",
         desc: "Premium Shiny Wall Tapestry – Karan Aujla 'Four You' Edition. Featuring the authentic official Four You artwork with reinforced top hanging loops. Add a bold, statement-making piece to your space with vivid color pop. (Currently sold out; join our priority restock list on WhatsApp).",
         btnText: "Sold Out — Join Restock Waitlist",
         waMsg: "Hey WALLWAVE team! 👋 Please notify me when the Karan Aujla Four You Flag restocks for the next drop.",
         images: [
           "images/karan-flag-flat.png",
-          "images/tapestry-product.jpg",
-          "images/tapestry-room.jpg",
           "images/tapestry-wall.png",
-          "images/tapestry-detail.jpg"
+          "images/takecare-loop.jpg"
         ]
       }
     };
 
+    /* Hero Stage Slideshow */
+    const HERO_SLIDES = [
+      { key: 'honestly', img: 'images/godsplan-room.png', title: 'Honestly Nevermind Flag', sub: 'Chrome Drip • 45 × 35" • ₹2,099' },
+      { key: 'takecare', img: 'images/takecare-room.png', title: 'Take Care Flag', sub: 'Candlelight & Owl Art • 45 × 35" • ₹2,099' },
+      { key: 'vodka', img: 'images/vodka-room.png', title: 'Absolut Vodka Flag', sub: 'Lacquered Sheen • 45 × 35" • ₹2,099' }
+    ];
+
+    let heroIdx = 0;
+    let heroTimer = null;
+
+    function setHeroSlide(i) {
+      heroIdx = i;
+      const slide = HERO_SLIDES[heroIdx];
+      const imgEl = document.getElementById('heroStageImg');
+      imgEl.style.opacity = '0.3';
+      setTimeout(() => {
+        imgEl.src = slide.img;
+        imgEl.alt = slide.title;
+        imgEl.style.opacity = '1';
+      }, 140);
+      document.getElementById('heroCaptionTitle').textContent = slide.title;
+      document.getElementById('heroCaptionSub').textContent = slide.sub;
+      document.querySelectorAll('.hero-stage-dot').forEach((d, idx) => d.classList.toggle('active', idx === heroIdx));
+    }
+
+    function openHeroProductModal() {
+      openProductModal(HERO_SLIDES[heroIdx].key);
+    }
+
+    function quickAddHeroSlide() {
+      addToBag(HERO_SLIDES[heroIdx].key, 1);
+      openBagDrawer();
+    }
+
+    function startHeroAuto() {
+      heroTimer = setInterval(() => setHeroSlide((heroIdx + 1) % HERO_SLIDES.length), 4600);
+    }
+
+    const heroStageEl = document.getElementById('heroStage');
+    heroStageEl.addEventListener('mouseenter', () => clearInterval(heroTimer));
+    heroStageEl.addEventListener('mouseleave', startHeroAuto);
+    startHeroAuto();
+
+    /* Craftsmanship Tab Switcher */
+    let craftSwapTimer = null;
+    function switchCraftTab(btn, imgSrc, labelText, altText) {
+      clearTimeout(craftSwapTimer);
+      document.querySelectorAll('.craft-tab-card').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      const frame = document.getElementById('craftMediaFrame');
+      const img = document.getElementById('craftImg');
+      frame.classList.toggle('is-diagram', imgSrc.includes('vodka-size.jpg'));
+      img.style.opacity = '0.3';
+      craftSwapTimer = setTimeout(() => {
+        img.src = imgSrc;
+        if (altText) img.alt = altText;
+        img.style.opacity = '1';
+      }, 95);
+      document.getElementById('craftLabel').textContent = labelText;
+    }
+
+    /* Quick View Modal & Gallery */
     let activeModalKey = 'honestly';
     let activeImgIdx = 0;
+    let modalQty = 1;
 
     function openProductModal(key) {
       const p = PRODUCTS[key];
       if (!p) return;
       activeModalKey = key;
       activeImgIdx = 0;
+      modalQty = 1;
+      document.getElementById('modalQtyVal').textContent = '1';
 
       document.getElementById('modalTitle').textContent = p.title;
       document.getElementById('modalTag').textContent = p.tag;
       document.getElementById('modalSubtitle').innerHTML = p.subtitle;
       document.getElementById('modalPriceCurrent').textContent = p.price;
       document.getElementById('modalPriceMrp').textContent = p.mrp;
+      document.getElementById('modalSaveBadge').textContent = p.discountLabel;
       document.getElementById('modalDesc').textContent = p.desc;
 
       const stockBadge = document.getElementById('modalStockBadge');
       document.getElementById('modalStockText').textContent = p.stockText;
       stockBadge.classList.toggle('sold-out', p.isSoldOut);
 
+      document.getElementById('modalControlsRow').style.display = p.isSoldOut ? 'none' : 'grid';
       const addBagBtn = document.getElementById('modalAddBagBtn');
       addBagBtn.style.display = p.isSoldOut ? 'none' : 'block';
       addBagBtn.textContent = `Add to Bag — ${p.price}`;
@@ -2496,9 +3471,17 @@
       buyBtn.classList.toggle('sold-out', p.isSoldOut);
 
       renderModalGallery(p.images);
-      document.getElementById('modalMainBox').classList.remove('zoomed');
+      const box = document.getElementById('modalMainBox');
+      box.classList.remove('zoomed');
       document.getElementById('quickModal').classList.add('active');
       document.body.style.overflow = 'hidden';
+    }
+
+    function stepModalQty(delta) {
+      modalQty = Math.max(1, Math.min(10, modalQty + delta));
+      document.getElementById('modalQtyVal').textContent = modalQty;
+      const p = PRODUCTS[activeModalKey];
+      document.getElementById('modalAddBagBtn').textContent = `Add ${modalQty > 1 ? modalQty + ' ' : ''}to Bag — ₹${(p.priceNum * modalQty).toLocaleString('en-IN')}`;
     }
 
     function renderModalGallery(images) {
@@ -2519,14 +3502,14 @@
       const list = images || p.images;
       activeImgIdx = (idx + list.length) % list.length;
       const mainImg = document.getElementById('modalMainImg');
+      const box = document.getElementById('modalMainBox');
+      box.classList.toggle('contain-mode', list[activeImgIdx].includes('karan-flag-flat.png') || list[activeImgIdx].includes('vodka-size.jpg'));
       mainImg.style.opacity = '0.35';
       setTimeout(() => {
         mainImg.src = list[activeImgIdx];
         mainImg.style.opacity = '1';
       }, 90);
-      document.querySelectorAll('.modal-thumb').forEach((t, i) => {
-        t.classList.toggle('active', i === activeImgIdx);
-      });
+      document.querySelectorAll('.modal-thumb').forEach((t, i) => t.classList.toggle('active', i === activeImgIdx));
     }
 
     function stepGallery(dir) {
@@ -2534,7 +3517,23 @@
     }
 
     function toggleZoom() {
-      document.getElementById('modalMainBox').classList.toggle('zoomed');
+      const box = document.getElementById('modalMainBox');
+      const img = document.getElementById('modalMainImg');
+      const isZoomed = box.classList.toggle('zoomed');
+      if (!isZoomed) img.style.transformOrigin = 'center center';
+    }
+
+    function panZoom(e) {
+      const box = document.getElementById('modalMainBox');
+      if (!box.classList.contains('zoomed')) return;
+      const rect = box.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      document.getElementById('modalMainImg').style.transformOrigin = `${x}% ${y}%`;
+    }
+
+    function toggleAcc(btn) {
+      btn.closest('.acc-item').classList.toggle('open');
     }
 
     function closeProductModal() {
@@ -2543,40 +3542,74 @@
       document.body.style.overflow = '';
     }
 
-    /* Filter Drops */
+    /* Filter & Sort Drops */
     function filterDrops(filter, btn) {
       document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
       btn.classList.add('active');
       document.querySelectorAll('.drop-card').forEach(card => {
         const status = card.getAttribute('data-status');
-        const show = filter === 'all' || status === filter;
-        card.classList.toggle('is-hidden', !show);
+        card.classList.toggle('is-hidden', filter !== 'all' && status !== filter);
       });
+    }
+
+    function sortDrops(mode) {
+      const grid = document.getElementById('dropsGrid');
+      const cards = Array.from(grid.children);
+      cards.sort((a, b) => {
+        if (mode === 'price-desc') return Number(b.dataset.price) - Number(a.dataset.price);
+        if (mode === 'price-asc') return Number(a.dataset.price) - Number(b.dataset.price);
+        return Number(a.dataset.order) - Number(b.dataset.order);
+      });
+      cards.forEach(c => grid.appendChild(c));
+    }
+
+    /* Wishlist State */
+    let wishlist = JSON.parse(localStorage.getItem('wallwave-wish') || '[]');
+    function syncWishlistUI() {
+      document.querySelectorAll('.wishlist-btn').forEach(btn => {
+        const key = btn.getAttribute('data-wish');
+        const saved = wishlist.includes(key);
+        btn.classList.toggle('saved', saved);
+        btn.querySelector('svg').setAttribute('fill', saved ? 'currentColor' : 'none');
+      });
+    }
+
+    function toggleWish(key, btn) {
+      if (wishlist.includes(key)) {
+        wishlist = wishlist.filter(k => k !== key);
+        showToast('Removed from saved items');
+      } else {
+        wishlist.push(key);
+        showToast(`Saved ${PRODUCTS[key].title}`);
+      }
+      localStorage.setItem('wallwave-wish', JSON.stringify(wishlist));
+      syncWishlistUI();
     }
 
     /* Shopping Bag State */
     let bag = JSON.parse(localStorage.getItem('wallwave-bag') || '[]');
+    let bagNote = localStorage.getItem('wallwave-note') || '';
 
     function saveBag() {
       localStorage.setItem('wallwave-bag', JSON.stringify(bag));
       renderBag();
     }
 
-    function addToBag(key) {
+    function addToBag(key, qty = 1) {
       const p = PRODUCTS[key];
       if (!p || p.isSoldOut) return;
       const existing = bag.find(item => item.id === key);
       if (existing) {
-        existing.qty += 1;
+        existing.qty += qty;
       } else {
-        bag.push({ id: key, qty: 1 });
+        bag.push({ id: key, qty });
       }
       saveBag();
       showToast(`${p.title} added to bag`);
     }
 
     function addCurrentModalToBag() {
-      addToBag(activeModalKey);
+      addToBag(activeModalKey, modalQty);
       closeProductModal();
       openBagDrawer();
     }
@@ -2585,9 +3618,7 @@
       const item = bag.find(i => i.id === key);
       if (!item) return;
       item.qty += delta;
-      if (item.qty <= 0) {
-        bag = bag.filter(i => i.id !== key);
-      }
+      if (item.qty <= 0) bag = bag.filter(i => i.id !== key);
       saveBag();
     }
 
@@ -2596,32 +3627,66 @@
       saveBag();
     }
 
+    function updateBagNote(val) {
+      bagNote = val;
+      localStorage.setItem('wallwave-note', val);
+      updateBagCheckoutLink();
+    }
+
+    function getOrderText() {
+      let subtotal = 0;
+      const lines = bag.map(entry => {
+        const p = PRODUCTS[entry.id];
+        subtotal += p.priceNum * entry.qty;
+        return `• ${entry.qty}x ${p.title} (45x35") — ₹${(p.priceNum * entry.qty).toLocaleString('en-IN')}`;
+      });
+      const noteText = bagNote.trim() ? `\nDelivery Details: ${bagNote.trim()}` : `\nMy delivery address: `;
+      return `Hey WALLWAVE team! 👋 I'd like to place an order:\n\n${lines.join('\n')}\n\nOrder Total: ₹${subtotal.toLocaleString('en-IN')} (Free Express Tube Shipping)${noteText}`;
+    }
+
+    function updateBagCheckoutLink() {
+      const btn = document.getElementById('bagCheckoutBtn');
+      if (btn && bag.length > 0) {
+        btn.href = "https://wa.me/918699168853?text=" + encodeURIComponent(getOrderText());
+      }
+    }
+
+    function copyBagSummary() {
+      if (navigator.clipboard && bag.length > 0) {
+        navigator.clipboard.writeText(getOrderText());
+        showToast('Order summary copied');
+      }
+    }
+
     function renderBag() {
       const totalItems = bag.reduce((sum, i) => sum + i.qty, 0);
-      const countEl = document.getElementById('bagCount');
-      countEl.textContent = totalItems;
-      countEl.classList.toggle('has-items', totalItems > 0);
+      document.getElementById('bagCount').textContent = totalItems;
       document.getElementById('bagHeaderCount').textContent = totalItems;
 
       const listEl = document.getElementById('bagItemsList');
       const footerEl = document.getElementById('bagFooter');
+      const shipBar = document.getElementById('bagShippingBar');
 
       if (bag.length === 0) {
-        listEl.innerHTML = '<div class="bag-empty">Your bag is currently empty.<br>Select a flag from Drop 01 to begin.</div>';
+        shipBar.style.display = 'none';
         footerEl.style.display = 'none';
+        listEl.innerHTML = `
+          <div style="text-align:center; padding:42px 12px; color:var(--text-muted);">
+            <p style="font-size:15px; margin-bottom:18px;">Your shopping bag is empty.</p>
+            <button class="btn-primary" onclick="addToBag('honestly'); renderBag();">Add Honestly Nevermind — ₹2,099</button>
+          </div>
+        `;
         return;
       }
 
+      shipBar.style.display = 'block';
       let subtotal = 0;
-      let waLines = [];
       listEl.innerHTML = '';
 
       bag.forEach(entry => {
         const p = PRODUCTS[entry.id];
         if (!p) return;
         subtotal += p.priceNum * entry.qty;
-        waLines.push(`• ${entry.qty}x ${p.title} (45x35") — ₹${(p.priceNum * entry.qty).toLocaleString('en-IN')}`);
-
         const row = document.createElement('div');
         row.className = 'bag-item';
         row.innerHTML = `
@@ -2629,13 +3694,13 @@
           <div class="bag-item-info">
             <div>
               <div class="bag-item-title">${p.title}</div>
-              <div class="bag-item-meta">45 &times; 35" &bull; ${p.price}</div>
+              <div class="bag-item-meta">45 &times; 35" Satin &bull; ₹${(p.priceNum * entry.qty).toLocaleString('en-IN')}</div>
             </div>
             <div class="bag-item-controls">
-              <div class="qty-stepper">
-                <button onclick="updateQty('${entry.id}', -1)" aria-label="Decrease quantity">&minus;</button>
-                <span>${entry.qty}</span>
-                <button onclick="updateQty('${entry.id}', 1)" aria-label="Increase quantity">+</button>
+              <div class="qty-stepper" style="height:30px;">
+                <button onclick="updateQty('${entry.id}', -1)" style="width:28px;" aria-label="Decrease quantity">&minus;</button>
+                <span style="font-size:12px;">${entry.qty}</span>
+                <button onclick="updateQty('${entry.id}', 1)" style="width:28px;" aria-label="Increase quantity">+</button>
               </div>
               <button class="bag-remove-btn" onclick="removeFromBag('${entry.id}')">Remove</button>
             </div>
@@ -2644,9 +3709,36 @@
         listEl.appendChild(row);
       });
 
+      // Smart Upsell if any available flag is not in bag
+      const missingKey = ['honestly', 'takecare', 'vodka'].find(k => !bag.some(i => i.id === k));
+      if (missingKey) {
+        const up = PRODUCTS[missingKey];
+        const upBox = document.createElement('div');
+        upBox.className = 'bag-upsell';
+        upBox.innerHTML = `
+          <div class="bag-upsell-left">
+            <img src="${up.images[0]}" alt="${up.title}" class="bag-upsell-img">
+            <div>
+              <div style="font-family:var(--font-display); font-size:12px; font-weight:700; text-transform:uppercase;">Pair With ${up.title}</div>
+              <div style="font-size:12px; color:var(--text-muted);">${up.price} &bull; Ready to ship</div>
+            </div>
+          </div>
+          <button class="btn-card-bag" style="height:32px; padding:0 12px;" onclick="addToBag('${missingKey}')">+ Add</button>
+        `;
+        listEl.appendChild(upBox);
+      }
+
+      // Optional Delivery Details Input
+      const noteWrap = document.createElement('div');
+      noteWrap.className = 'bag-note-wrap';
+      noteWrap.innerHTML = `
+        <label class="bag-note-label" for="bagNoteInput">Name &amp; City / Pincode (Optional)</label>
+        <input type="text" id="bagNoteInput" class="bag-note-input" placeholder="e.g. Kabir, Bandra West Mumbai 400050" value="${bagNote.replace(/"/g, '&quot;')}" oninput="updateBagNote(this.value)">
+      `;
+      listEl.appendChild(noteWrap);
+
       document.getElementById('bagSubtotalVal').textContent = `₹${subtotal.toLocaleString('en-IN')}`;
-      const fullMsg = `Hey WALLWAVE team! 👋 I'd like to place an order:\n\n${waLines.join('\n')}\n\nTotal: ₹${subtotal.toLocaleString('en-IN')} (Free Express Shipping)\n\nMy delivery address: `;
-      document.getElementById('bagCheckoutBtn').href = "https://wa.me/918699168853?text=" + encodeURIComponent(fullMsg);
+      updateBagCheckoutLink();
       footerEl.style.display = 'block';
     }
 
@@ -2661,20 +3753,72 @@
       document.body.style.overflow = '';
     }
 
-    /* Toast & Utilities */
+    /* Search Overlay (Cmd+K) */
+    function openSearch() {
+      document.getElementById('searchOverlay').classList.add('active');
+      renderSearchResults('');
+      setTimeout(() => document.getElementById('searchInput').focus(), 60);
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeSearch() {
+      document.getElementById('searchOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function renderSearchResults(q) {
+      const query = q.trim().toLowerCase();
+      const box = document.getElementById('searchResults');
+      const items = Object.values(PRODUCTS).filter(p => !query || p.title.toLowerCase().includes(query) || p.keywords.includes(query));
+      if (items.length === 0) {
+        box.innerHTML = '<div style="padding:24px; text-align:center; color:var(--text-muted); font-size:14px;">No flags matched your search.</div>';
+        return;
+      }
+      box.innerHTML = '';
+      items.forEach(p => {
+        const row = document.createElement('div');
+        row.className = 'search-result-row';
+        row.onclick = () => { closeSearch(); openProductModal(p.id); };
+        row.innerHTML = `
+          <img src="${p.images[0]}" alt="${p.title}" class="search-result-img">
+          <div style="flex:1;">
+            <div style="font-family:var(--font-display); font-size:14px; font-weight:700; text-transform:uppercase;">${p.title}</div>
+            <div style="font-size:12px; color:var(--text-muted);">${p.isSoldOut ? 'Sold Out Archive' : p.price + ' • In Stock'}</div>
+          </div>
+          <span style="font-family:var(--font-display); font-size:11px; color:var(--accent); font-weight:700;">VIEW &rarr;</span>
+        `;
+        box.appendChild(row);
+      });
+    }
+
+    /* Category Early Access & VIP Form */
+    function requestNotify(catName) {
+      const msg = `Hey WALLWAVE team! 👋 Please notify me when the ${catName} category drops.`;
+      window.open("https://wa.me/918699168853?text=" + encodeURIComponent(msg), "_blank", "noopener");
+    }
+
+    function handleVipSignup(e) {
+      e.preventDefault();
+      const val = document.getElementById('vipInput').value.trim();
+      if (!val) return;
+      showToast(`Subscribed ${val} to Drop 02 alerts`);
+      document.getElementById('vipInput').value = '';
+    }
+
+    /* Utilities */
     let toastTimer;
     function showToast(msg) {
       const el = document.getElementById('toastBanner');
       el.textContent = msg;
       el.classList.add('show');
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
     }
 
-    function copyEmail(e) {
+    function copyEmail() {
       if (navigator.clipboard) {
         navigator.clipboard.writeText('cswallwave@gmail.com');
-        showToast('Email copied: cswallwave@gmail.com');
+        showToast('Copied email: cswallwave@gmail.com');
       }
     }
 
@@ -2682,15 +3826,17 @@
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileNavDrawer = document.getElementById('mobileNavDrawer');
     mobileMenuBtn.addEventListener('click', () => mobileNavDrawer.classList.toggle('open'));
-    function closeMobileNav() {
-      mobileNavDrawer.classList.remove('open');
-    }
+    function closeMobileNav() { mobileNavDrawer.classList.remove('open'); }
 
-    /* Keyboard shortcuts */
+    /* Keyboard Navigation */
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openSearch();
+      } else if (e.key === 'Escape') {
         closeProductModal();
         closeBagDrawer();
+        closeSearch();
       } else if (document.getElementById('quickModal').classList.contains('active')) {
         if (e.key === 'ArrowRight') stepGallery(1);
         if (e.key === 'ArrowLeft') stepGallery(-1);
@@ -2698,24 +3844,34 @@
     });
 
     /* Scroll Progress & Reveal Observer */
+    function revealAboveFold() {
+      document.querySelectorAll('.reveal:not(.in-view)').forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight + 60) {
+          el.classList.add('in-view');
+        }
+      });
+    }
+
     window.addEventListener('scroll', () => {
       const h = document.documentElement;
       const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
       document.getElementById('scrollProgress').style.width = `${Math.min(100, Math.max(0, pct))}%`;
+      revealAboveFold();
     }, { passive: true });
 
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
+      entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('in-view');
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.1 });
+    }, { rootMargin: '60px 0px 60px 0px', threshold: 0.01 });
 
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    revealAboveFold();
 
-    /* Dual Theme Engine */
+    /* Theme Engine */
     const themeBtn = document.getElementById('themeBtn');
     const sunIcon = document.getElementById('iconSun');
     const moonIcon = document.getElementById('iconMoon');
@@ -2736,8 +3892,7 @@
     if (savedTheme) {
       applyTheme(savedTheme);
     } else {
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      applyTheme(prefersDark ? 'dark' : 'light');
+      applyTheme(window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     }
 
     themeBtn.addEventListener('click', () => {
@@ -2751,6 +3906,7 @@
       }
     });
 
+    syncWishlistUI();
     renderBag();
   </script>
 </body>
