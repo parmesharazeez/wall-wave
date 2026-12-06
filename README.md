@@ -1,6 +1,6 @@
-# WALLWAVE — Drop 01 // Glossy Wall Flags
+# WALLWAVE — Architectural Streetwear Wall Flags (Drop 01)
 
-> Wall art built different. Premium glossy-finish wall tapestries & streetwear flags engineered with reinforced corner loops for zero-damage hanging.
+> Wall art built different. An Awwwards-inspired, Bluorng-influenced architectural storefront featuring genuine **Neue Haas Grotesk** typography, 4 switchable studio themes, kinetic reveals, and instant WhatsApp checkout.
 
 ## Current Drop 01 & Pricing
 - **Honestly Nevermind Flag** — ₹2,099 (Chrome drip typography, 45×35")
@@ -8,15 +8,12 @@
 - **Absolut Vodka Flag (Original Edition)** — ₹2,099 (Crisp contrast & lacquered sheen, 45×35")
 - **Karan Aujla "Four You" Tapestry** — ₹1,999 (**SOLD OUT** — Restocking soon)
 
-## Storefront Experience
-- **Flagship 3-Column Header:** Centered chrome brand medallion, navigation links, instant Search (`⌘K`), Dual Theme toggle, and live Bag badge.
-- **Typography:** Genuine **Neue Haas Grotesk Display & Text** served locally from `fonts/` for crisp editorial hierarchy.
-- **Dual Mode:** Automatic OS preference detection (`prefers-color-scheme`) paired with a manual Light / Dark theme toggle.
-- **Interactive Hero Stage:** Live rotating lookbook showcase with one-tap bag addition.
-- **Category Roadmap:** Positioning Wall Flags as Category 01 alongside upcoming drops (Tufted Rugs, Neon Lighting, Framed Prints).
-- **Size & Craftsmanship Inspector:** Interactive preview showcasing macro sewn corner loops (`takecare-loop.jpg`), 45×35" scale (`vodka-size.jpg`), and satin gloss weave (`vodka-best.png`).
-- **Shopping Bag & Quick View Modal:** Multi-angle gallery with pan-zoom, quantity steppers, saved wishlist, delivery note input, and direct WhatsApp checkout (`+91 8699168853`).
-- **7-Day Returns:** Handled via `cswallwave@gmail.com` with a 24-hour revert policy.
+## Design, Motion & Storefront Features
+- **4 Curated Themes:** **Obsidian Noir** *(Dark)*, **Bluorng Chalk** *(#EFEFEF Light)*, **Electric Cobalt**, and **Warm Archive** *(Museum Limestone)* — auto-adapts to OS light/dark preference on first load.
+- **Kinetic Animation Architecture:** Brief exhibition curtain reveal, masked hero headline line-up animation, continuous RTL warning ticker, LTR kinetic statement ribbon, custom pointer reticle, and Bluorng 75ms staggered scroll-trigger reveals.
+- **Typography:** Genuine **Neue Haas Grotesk Display & Text** served locally from `fonts/`.
+- **Interactive Shop Experience:** Category roadmap (`Wall Flags` Live + Rugs/Neon/Prints Coming Soon), live Spotlight Search (`⌘K`), Wishlist persistence, custom Sort dropdown & Filter pills, Pan-Zoom Quick View modal, and slide-over Shopping Bag drawer.
+- **Concierge & Returns:** Direct WhatsApp checkout via `+91 8699168853` and 7-day returns handled via `cswallwave@gmail.com` (24-hour revert policy).
 
 ## Running Locally
 ```bash
